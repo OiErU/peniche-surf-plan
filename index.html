@@ -667,111 +667,163 @@ a { color: inherit; text-underline-offset: 3px; }
 .live-cam-read { font-size: 13.5px; line-height: 1.5; color: var(--ink); }
 .live-cam-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 
-/* 7. Compact Check-in Card */
+/* 7. Fill-in Sentence Check-in Card */
 .checkin-card {
   background: var(--card);
   border-radius: var(--radius-card);
-  padding: 18px;
+  padding: 22px 20px 20px;
   color: var(--ink);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 18px;
+  box-shadow: 0 2px 14px rgba(35, 24, 20, 0.05);
 }
-.checkin-card-head {
+.checkin-eyebrow {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.checkin-sentence {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(22px, 6.2vw, 26px);
+  line-height: 1.44;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.checkin-slot {
+  display: inline;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  padding: 1px 3px 3px;
+  margin: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  background-image: linear-gradient(var(--coral), var(--coral));
+  background-size: 100% 4px;
+  background-position: 0 calc(100% - 1px);
+  background-repeat: no-repeat;
+  transition: background-color 0.14s ease, padding 0.14s ease;
+}
+.checkin-slot[aria-expanded="true"] {
+  background-color: var(--coral);
+  background-image: none;
+  padding: 2px 7px 3px;
+}
+.checkin-picker {
+  background: var(--sand);
+  border-radius: 20px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.checkin-picker-head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
+  padding: 2px 4px 0;
 }
-.checkin-card-head h3 {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 17px;
-  letter-spacing: -0.02em;
-}
-.checkin-more-btn {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--ink-soft);
-  text-decoration: underline;
-  min-height: 36px;
-  padding: 0 4px;
-}
-.checkin-stars-row {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 8px;
-}
-.checkin-star-btn {
-  min-height: 44px;
-  border-radius: var(--radius-chip);
-  background: var(--sand-2);
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 14px;
-  transition: background 0.14s ease, color 0.14s ease;
-}
-.checkin-star-btn[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--sand);
-}
-.checkin-extra {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding-top: 6px;
-  border-top: 1px solid var(--ink-line);
-}
-.checkin-group { display: flex; flex-direction: column; gap: 6px; }
-.checkin-label {
+.checkin-picker-label {
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
-.checkin-pills { display: flex; flex-wrap: wrap; gap: 6px; }
-.checkin-pill {
-  min-height: 36px;
-  padding: 6px 11px;
-  border-radius: var(--radius-pill);
-  background: var(--sand);
-  color: var(--ink);
+.checkin-picker-meta {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
+  color: var(--ink-soft);
 }
-.checkin-pill[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--sand);
+.checkin-picker-grid {
+  display: grid;
+  gap: 6px;
+}
+.checkin-picker-grid.is-2col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.checkin-picker-grid.is-1col {
+  grid-template-columns: minmax(0, 1fr);
+}
+.checkin-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  transition: background 0.14s ease, opacity 0.14s ease, box-shadow 0.14s ease;
+}
+.checkin-option .checkin-check {
+  opacity: 0;
+  font-weight: 700;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+.checkin-option[aria-pressed="true"] {
+  background: var(--card);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(35, 24, 20, 0.07);
+}
+.checkin-option[aria-pressed="true"] .checkin-check {
+  opacity: 1;
+}
+.checkin-option.is-dimmed {
+  opacity: 0.4;
 }
 .checkin-actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 .checkin-save-btn {
-  flex: 1 1 auto;
+  width: 100%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 46px;
-  padding: 0 16px;
-  border-radius: var(--radius-btn);
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: 16px;
   background: var(--ink);
-  color: var(--sand);
-  font-size: 13.5px;
+  color: var(--card);
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
 }
-.checkin-local-btn {
-  min-height: 46px;
-  padding: 0 14px;
-  border-radius: var(--radius-btn);
-  background: var(--sand-2);
-  color: var(--ink);
-  font-size: 12.5px;
-  font-weight: 600;
+.checkin-footer-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 2px;
+}
+.checkin-text-link {
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 .checkin-trigger-row {
   display: flex;
@@ -1326,36 +1378,55 @@ a { color: inherit; text-underline-offset: 3px; }
    <button type="button" class="surfed-btn" data-surfed-toggle="2026-11-29" aria-expanded="false">Mark surfed today</button>
   </div>
   <section class="checkin-card" data-checkin-panel data-checkin-date="2026-11-29" data-recommended-spot="molhe-leste" data-recommended-name="Molhe Leste" data-window-end="17:31" hidden aria-label="End-of-session check-in">
-   <div class="checkin-card-head">
-    <h3 data-checkin-heading>Back from Molhe Leste? Rate it</h3>
-    <button type="button" class="checkin-more-btn" data-checkin-more aria-expanded="false">More</button>
-   </div>
-   <div class="checkin-stars-row" role="group" aria-label="Session rating">
-    <button type="button" class="checkin-star-btn" data-checkin-stars="1" aria-pressed="false">1★</button><button type="button" class="checkin-star-btn" data-checkin-stars="2" aria-pressed="false">2★</button><button type="button" class="checkin-star-btn" data-checkin-stars="3" aria-pressed="false">3★</button><button type="button" class="checkin-star-btn" data-checkin-stars="4" aria-pressed="true">4★</button><button type="button" class="checkin-star-btn" data-checkin-stars="5" aria-pressed="false">5★</button>
-   </div>
-   <div class="checkin-extra" data-checkin-extra hidden>
-    <div class="checkin-group">
-     <span class="checkin-label">Where did you surf?</span>
-     <div class="checkin-pills" role="group" aria-label="Spot surfed">
-      <button type="button" class="checkin-pill" data-checkin-spot="molhe-leste" data-spot-label="Molhe Leste" aria-pressed="true">Molhe Leste</button><button type="button" class="checkin-pill" data-checkin-spot="cantinho" data-spot-label="Cantinho da Baia" aria-pressed="false">Cantinho da Baia</button><button type="button" class="checkin-pill" data-checkin-spot="supertubos" data-spot-label="Supertubos" aria-pressed="false">Supertubos</button><button type="button" class="checkin-pill" data-checkin-spot="baleal" data-spot-label="Baleal" aria-pressed="false">Baleal</button><button type="button" class="checkin-pill" data-checkin-spot="lagide" data-spot-label="Lagide" aria-pressed="false">Lagide</button><button type="button" class="checkin-pill" data-checkin-spot="belgas" data-spot-label="Rey Cortiço" aria-pressed="false">Rey Cortiço</button><button type="button" class="checkin-pill" data-checkin-spot="meio-da-baia" data-spot-label="Meio da Baia" aria-pressed="false">Meio da Baia</button><button type="button" class="checkin-pill" data-checkin-spot="almagreira" data-spot-label="Pico da Mota" aria-pressed="false">Pico da Mota</button><button type="button" class="checkin-pill" data-checkin-spot="cerro" data-spot-label="Cerro" aria-pressed="false">Cerro</button><button type="button" class="checkin-pill" data-checkin-spot="ericeira-ribeira-dilhas" data-spot-label="Ribeira d&#39;Ilhas" aria-pressed="false">Ribeira d&#39;Ilhas</button><button type="button" class="checkin-pill" data-checkin-spot="skipped" data-spot-label="Checked &amp; skipped" aria-pressed="false">Checked &amp; skipped</button>
-     </div>
+   <p class="checkin-eyebrow">Today's log · tap any word to change it</p>
+   <p class="checkin-sentence">
+    I surfed <button type="button" class="checkin-slot" data-checkin-slot="spot" aria-expanded="false">Molhe Leste</button>.
+    It was <button type="button" class="checkin-slot" data-checkin-slot="rating" aria-expanded="false">fun ★★★★</button>,
+    I caught <button type="button" class="checkin-slot" data-checkin-slot="waves" aria-expanded="false">10–15</button> waves
+    and it was <button type="button" class="checkin-slot" data-checkin-slot="conditions" aria-expanded="false">clean peelers &amp; fun</button>.
+   </p>
+   <div class="checkin-picker" data-checkin-picker="spot" hidden role="group" aria-label="Spot surfed">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">Spot</span>
+     <span class="checkin-picker-meta">Tap to pick</span>
     </div>
-    <div class="checkin-group" data-checkin-surf-fields>
-     <span class="checkin-label">Waves caught</span>
-     <div class="checkin-pills" role="group" aria-label="Rough waves caught">
-      <button type="button" class="checkin-pill" data-checkin-waves="0-5" aria-pressed="false">0–5</button><button type="button" class="checkin-pill" data-checkin-waves="5-10" aria-pressed="false">5–10</button><button type="button" class="checkin-pill" data-checkin-waves="10-15" aria-pressed="true">10–15</button><button type="button" class="checkin-pill" data-checkin-waves="15-25" aria-pressed="false">15–25</button><button type="button" class="checkin-pill" data-checkin-waves="25+" aria-pressed="false">25+</button>
-     </div>
+    <div class="checkin-picker-grid is-2col">
+     <button type="button" class="checkin-option" data-checkin-spot="molhe-leste" data-spot-label="Molhe Leste" aria-pressed="true"><span>Molhe Leste</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="cantinho" data-spot-label="Cantinho da Baia" aria-pressed="false"><span>Cantinho da Baia</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="supertubos" data-spot-label="Supertubos" aria-pressed="false"><span>Supertubos</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="baleal" data-spot-label="Baleal" aria-pressed="false"><span>Baleal</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="lagide" data-spot-label="Lagide" aria-pressed="false"><span>Lagide</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="belgas" data-spot-label="Rey Cortiço" aria-pressed="false"><span>Rey Cortiço</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="meio-da-baia" data-spot-label="Meio da Baia" aria-pressed="false"><span>Meio da Baia</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="almagreira" data-spot-label="Pico da Mota" aria-pressed="false"><span>Pico da Mota</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="cerro" data-spot-label="Cerro" aria-pressed="false"><span>Cerro</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="ericeira-ribeira-dilhas" data-spot-label="Ribeira d&#39;Ilhas" aria-pressed="false"><span>Ribeira d&#39;Ilhas</span><span class="checkin-check" aria-hidden="true">✓</span></button>
     </div>
-    <div class="checkin-group">
-     <span class="checkin-label">Conditions</span>
-     <div class="checkin-pills" role="group" aria-label="Session condition tags">
-      <button type="button" class="checkin-pill" data-checkin-tag="Clean peelers" aria-pressed="false">Clean peelers</button><button type="button" class="checkin-pill" data-checkin-tag="Glassy" aria-pressed="false">Glassy</button><button type="button" class="checkin-pill" data-checkin-tag="Fun" aria-pressed="false">Fun</button><button type="button" class="checkin-pill" data-checkin-tag="Too big" aria-pressed="false">Too big</button><button type="button" class="checkin-pill" data-checkin-tag="Too small" aria-pressed="false">Too small</button><button type="button" class="checkin-pill" data-checkin-tag="Too windy" aria-pressed="false">Too windy</button><button type="button" class="checkin-pill" data-checkin-tag="Closeouts" aria-pressed="false">Closeouts</button><button type="button" class="checkin-pill" data-checkin-tag="Clumping" aria-pressed="false">Clumping</button><button type="button" class="checkin-pill" data-checkin-tag="Crowded" aria-pressed="false">Crowded</button><button type="button" class="checkin-pill" data-checkin-tag="Empty" aria-pressed="false">Empty</button>
-     </div>
+   </div>
+   <div class="checkin-picker" data-checkin-picker="rating" hidden role="group" aria-label="Session rating">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">Rating</span>
+     <span class="checkin-picker-meta">1 to 5 stars</span>
+    </div>
+    <div class="checkin-picker-grid is-1col">
+     <button type="button" class="checkin-option" data-checkin-stars="5" data-rating-label="firing ★★★★★" aria-pressed="false"><span>firing ★★★★★</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-stars="4" data-rating-label="fun ★★★★" aria-pressed="true"><span>fun ★★★★</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-stars="3" data-rating-label="decent ★★★" aria-pressed="false"><span>decent ★★★</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-stars="2" data-rating-label="meh ★★" aria-pressed="false"><span>meh ★★</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-stars="1" data-rating-label="rough ★" aria-pressed="false"><span>rough ★</span><span class="checkin-check" aria-hidden="true">✓</span></button>
+    </div>
+   </div>
+   <div class="checkin-picker" data-checkin-picker="waves" hidden role="group" aria-label="Rough waves caught">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">Waves caught</span>
+     <span class="checkin-picker-meta">Rough count</span>
+    </div>
+    <div class="checkin-picker-grid is-1col">
+     <button type="button" class="checkin-option" data-checkin-waves="0-5" data-waves-label="0–5" aria-pressed="false"><span>0–5 waves</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-waves="5-10" data-waves-label="5–10" aria-pressed="false"><span>5–10 waves</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-waves="10-15" data-waves-label="10–15" aria-pressed="true"><span>10–15 waves</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-waves="15-25" data-waves-label="15–25" aria-pressed="false"><span>15–25 waves</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-waves="25+" data-waves-label="25+" aria-pressed="false"><span>25+ waves</span><span class="checkin-check" aria-hidden="true">✓</span></button>
+    </div>
+   </div>
+   <div class="checkin-picker" data-checkin-picker="conditions" hidden role="group" aria-label="Session condition tags">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">Conditions</span>
+     <span class="checkin-picker-meta" data-checkin-cond-count>2 of 3 picked</span>
+    </div>
+    <div class="checkin-picker-grid is-2col">
+     <button type="button" class="checkin-option" data-checkin-tag="Clean peelers" aria-pressed="true"><span>clean peelers</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Glassy" aria-pressed="false"><span>glassy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Wedges" aria-pressed="false"><span>wedges</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Tubes" aria-pressed="false"><span>tubes</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Ramps" aria-pressed="false"><span>ramps</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Punchy" aria-pressed="false"><span>punchy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Fun" aria-pressed="true"><span>fun</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Offshore" aria-pressed="false"><span>offshore</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too big" aria-pressed="false"><span>too big</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too small" aria-pressed="false"><span>too small</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too windy" aria-pressed="false"><span>too windy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Closeouts" aria-pressed="false"><span>closeouts</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Clumping" aria-pressed="false"><span>clumping</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Crowded" aria-pressed="false"><span>crowded</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Empty" aria-pressed="false"><span>empty</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Heavy" aria-pressed="false"><span>heavy</span><span class="checkin-check" aria-hidden="true">✓</span></button>
     </div>
    </div>
    <div class="checkin-actions">
-    <a class="checkin-save-btn" data-checkin-sync href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-11-29%20%7C%20spot%3Amolhe-leste%20%7C%20stars%3A4%20%7C%20waves%3A10-15&amp;body=date%3A%202026-11-29%0Arecommended_spot%3A%20molhe-leste%0Aactual_spot%3A%20molhe-leste%0Aoverride%3A%20false%0Astars%3A%204%0Awaves%3A%2010-15" target="_blank" rel="noopener">Save &amp; pause Mac runs</a>
-    <button type="button" class="checkin-local-btn" data-checkin-local>Hide Today on phone</button>
+    <a class="checkin-save-btn" data-checkin-sync href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-11-29%20%7C%20spot%3Amolhe-leste%20%7C%20stars%3A4%20%7C%20waves%3A10-15&amp;body=date%3A%202026-11-29%0Arecommended_spot%3A%20molhe-leste%0Aactual_spot%3A%20molhe-leste%0Aoverride%3A%20false%0Astars%3A%204%0Awaves%3A%2010-15%0Atags%3A%20Clean%20peelers%2C%20Fun" target="_blank" rel="noopener">Save &amp; pause Mac runs</a>
+   </div>
+   <div class="checkin-footer-links">
+    <a class="checkin-text-link" data-checkin-skip data-checkin-spot="skipped" data-spot-label="Checked &amp; skipped" href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-11-29%20%7C%20spot%3Askipped&amp;body=date%3A%202026-11-29%0Arecommended_spot%3A%20molhe-leste%0Aactual_spot%3A%20skipped%0Aoverride%3A%20false" target="_blank" rel="noopener">I checked and skipped</a>
+    <button type="button" class="checkin-text-link" data-checkin-local>Hide Today</button>
    </div>
   </section></div>
 
@@ -45551,7 +45622,7 @@ a { color: inherit; text-underline-offset: 3px; }
   }
 
   function collectCheckin(panel) {
-    const spotBtn = panel.querySelector('[data-checkin-spot][aria-pressed="true"]');
+    const spotBtn = panel.querySelector('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]');
     const starBtn = panel.querySelector('[data-checkin-stars][aria-pressed="true"]');
     const waveBtn = panel.querySelector('[data-checkin-waves][aria-pressed="true"]');
     const tags = [...panel.querySelectorAll('[data-checkin-tag][aria-pressed="true"]')].map((b) => b.dataset.checkinTag).filter(Boolean);
@@ -45562,15 +45633,57 @@ a { color: inherit; text-underline-offset: 3px; }
       recommendedSpotId: panel.dataset.recommendedSpot || '',
       spotId,
       spotName,
-      stars: spotId === 'skipped' ? null : Number(starBtn?.dataset.checkinStars || 4),
-      waves: spotId === 'skipped' ? null : (waveBtn?.dataset.checkinWaves || '10-15'),
+      stars: Number(starBtn?.dataset.checkinStars || 4),
+      waves: waveBtn?.dataset.checkinWaves || '10-15',
       tags,
     };
   }
 
-  function refreshCheckinLink(panel) {
+  function formatConditionPhrase(tags) {
+    const clean = (tags || []).map((t) => String(t).toLowerCase()).filter(Boolean);
+    if (!clean.length) return 'fun';
+    if (clean.length === 1) return clean[0];
+    if (clean.length === 2) return `${clean[0]} & ${clean[1]}`;
+    return `${clean.slice(0, -1).join(', ')} & ${clean[clean.length - 1]}`;
+  }
+
+  function setCheckinPicker(panel, slotName) {
+    panel.querySelectorAll('[data-checkin-slot]').forEach((btn) => {
+      btn.setAttribute('aria-expanded', String(Boolean(slotName) && btn.dataset.checkinSlot === slotName));
+    });
+    panel.querySelectorAll('[data-checkin-picker]').forEach((picker) => {
+      picker.hidden = !slotName || picker.dataset.checkinPicker !== slotName;
+    });
+  }
+
+  function syncCheckinSentence(panel) {
+    const payload = collectCheckin(panel);
+    const spotSlot = panel.querySelector('[data-checkin-slot="spot"]');
+    const ratingSlot = panel.querySelector('[data-checkin-slot="rating"]');
+    const wavesSlot = panel.querySelector('[data-checkin-slot="waves"]');
+    const condSlot = panel.querySelector('[data-checkin-slot="conditions"]');
+    const starBtn = panel.querySelector('[data-checkin-stars][aria-pressed="true"]');
+    const waveBtn = panel.querySelector('[data-checkin-waves][aria-pressed="true"]');
+    if (spotSlot && payload.spotName) spotSlot.textContent = payload.spotName;
+    if (ratingSlot && starBtn?.dataset.ratingLabel) ratingSlot.textContent = starBtn.dataset.ratingLabel;
+    if (wavesSlot && waveBtn?.dataset.wavesLabel) wavesSlot.textContent = waveBtn.dataset.wavesLabel;
+    if (condSlot) condSlot.textContent = formatConditionPhrase(payload.tags);
+
+    const tagBtns = [...panel.querySelectorAll('[data-checkin-tag]')];
+    const pickedCount = tagBtns.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
+    const countEl = panel.querySelector('[data-checkin-cond-count]');
+    if (countEl) countEl.textContent = `${pickedCount} of 3 picked`;
+    tagBtns.forEach((b) => {
+      const pressed = b.getAttribute('aria-pressed') === 'true';
+      b.classList.toggle('is-dimmed', pickedCount >= 3 && !pressed);
+    });
+
     const link = panel.querySelector('[data-checkin-sync]');
-    if (link) link.href = buildCheckinHref(collectCheckin(panel));
+    if (link) link.href = buildCheckinHref(payload);
+  }
+
+  function refreshCheckinLink(panel) {
+    syncCheckinSentence(panel);
   }
 
   function revealCheckinForSpot(spotId) {
@@ -45580,14 +45693,14 @@ a { color: inherit; text-underline-offset: 3px; }
     const toggle = document.querySelector('[data-surfed-toggle]');
     if (toggle) toggle.setAttribute('aria-expanded', 'true');
     if (spotId) {
-      const targetBtn = panel.querySelector(`[data-checkin-spot="${CSS.escape(spotId)}"]`);
+      const targetBtn = panel.querySelector(`[data-checkin-picker="spot"] [data-checkin-spot="${CSS.escape(spotId)}"]`);
       if (targetBtn) {
-        panel.querySelectorAll('[data-checkin-spot]').forEach((b) => b.setAttribute('aria-pressed', String(b === targetBtn)));
-        const heading = panel.querySelector('[data-checkin-heading]');
-        if (heading && targetBtn.dataset.spotLabel) heading.textContent = `Back from ${targetBtn.dataset.spotLabel}? Rate it`;
+        panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot]').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b === targetBtn));
+        });
       }
     }
-    refreshCheckinLink(panel);
+    syncCheckinSentence(panel);
   }
 
   function maybeAutoRevealCheckin() {
@@ -45711,32 +45824,48 @@ a { color: inherit; text-underline-offset: 3px; }
       return;
     }
 
-    const moreBtn = event.target.closest('[data-checkin-more]');
-    if (moreBtn) {
-      const panel = moreBtn.closest('[data-checkin-panel]');
-      const extra = panel?.querySelector('[data-checkin-extra]');
-      if (extra) {
-        extra.hidden = !extra.hidden;
-        moreBtn.setAttribute('aria-expanded', String(!extra.hidden));
-        moreBtn.textContent = extra.hidden ? 'More' : 'Less';
+    const slotBtn = event.target.closest('[data-checkin-slot]');
+    if (slotBtn) {
+      const panel = slotBtn.closest('[data-checkin-panel]');
+      if (panel) {
+        const isOpen = slotBtn.getAttribute('aria-expanded') === 'true';
+        setCheckinPicker(panel, isOpen ? null : slotBtn.dataset.checkinSlot);
       }
       return;
     }
 
-    const spotPill = event.target.closest('[data-checkin-spot]');
+    const skipBtn = event.target.closest('[data-checkin-skip]');
+    if (skipBtn) {
+      const panel = skipBtn.closest('[data-checkin-panel]');
+      if (panel) {
+        const skippedPayload = {
+          date: panel.dataset.checkinDate || days[0]?.dataset.day || '',
+          recommendedSpotId: panel.dataset.recommendedSpot || '',
+          spotId: 'skipped',
+          spotName: 'Checked & skipped',
+          stars: null,
+          waves: null,
+          tags: [],
+        };
+        skipBtn.href = buildCheckinHref(skippedPayload);
+        writeSurfedCheckin(skippedPayload);
+        setCheckinPicker(panel, null);
+        panel.hidden = true;
+        applySurfedState({ autoSwitch: true });
+        window.scrollTo({ top: 0, behavior: motion() });
+      }
+      return;
+    }
+
+    const spotPill = event.target.closest('[data-checkin-picker="spot"] [data-checkin-spot]');
     if (spotPill) {
       const panel = spotPill.closest('[data-checkin-panel]');
       if (panel) {
-        panel.querySelectorAll('[data-checkin-spot]').forEach((b) => b.setAttribute('aria-pressed', String(b === spotPill)));
-        const surfFields = panel.querySelector('[data-checkin-surf-fields]');
-        if (surfFields) surfFields.hidden = spotPill.dataset.checkinSpot === 'skipped';
-        const heading = panel.querySelector('[data-checkin-heading]');
-        if (heading && spotPill.dataset.spotLabel) {
-          heading.textContent = spotPill.dataset.checkinSpot === 'skipped'
-            ? 'Checked & skipped today?'
-            : `Back from ${spotPill.dataset.spotLabel}? Rate it`;
-        }
-        refreshCheckinLink(panel);
+        panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot]').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b === spotPill));
+        });
+        syncCheckinSentence(panel);
+        setCheckinPicker(panel, 'rating');
       }
       return;
     }
@@ -45746,7 +45875,8 @@ a { color: inherit; text-underline-offset: 3px; }
       const panel = starPill.closest('[data-checkin-panel]');
       if (panel) {
         panel.querySelectorAll('[data-checkin-stars]').forEach((b) => b.setAttribute('aria-pressed', String(b === starPill)));
-        refreshCheckinLink(panel);
+        syncCheckinSentence(panel);
+        setCheckinPicker(panel, 'waves');
       }
       return;
     }
@@ -45756,7 +45886,8 @@ a { color: inherit; text-underline-offset: 3px; }
       const panel = wavePill.closest('[data-checkin-panel]');
       if (panel) {
         panel.querySelectorAll('[data-checkin-waves]').forEach((b) => b.setAttribute('aria-pressed', String(b === wavePill)));
-        refreshCheckinLink(panel);
+        syncCheckinSentence(panel);
+        setCheckinPicker(panel, 'conditions');
       }
       return;
     }
@@ -45764,8 +45895,16 @@ a { color: inherit; text-underline-offset: 3px; }
     const tagPill = event.target.closest('[data-checkin-tag]');
     if (tagPill) {
       const panel = tagPill.closest('[data-checkin-panel]');
-      tagPill.setAttribute('aria-pressed', String(tagPill.getAttribute('aria-pressed') !== 'true'));
-      if (panel) refreshCheckinLink(panel);
+      if (panel) {
+        const isPressed = tagPill.getAttribute('aria-pressed') === 'true';
+        const selected = [...panel.querySelectorAll('[data-checkin-tag][aria-pressed="true"]')];
+        if (isPressed) {
+          if (selected.length > 1) tagPill.setAttribute('aria-pressed', 'false');
+        } else if (selected.length < 3) {
+          tagPill.setAttribute('aria-pressed', 'true');
+        }
+        syncCheckinSentence(panel);
+      }
       return;
     }
 
