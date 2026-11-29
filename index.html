@@ -292,11 +292,12 @@ a { color: inherit; text-underline-offset: 3px; }
 .hero-window {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 38px;
-  line-height: 1.02;
+  font-size: clamp(23px, 7.2vw, 30px);
+  line-height: 1.05;
   letter-spacing: -0.03em;
   margin-top: 6px;
   color: inherit;
+  white-space: nowrap;
 }
 .hero-leave-row {
   margin-top: 12px;
@@ -1210,14 +1211,14 @@ a { color: inherit; text-underline-offset: 3px; }
   </div>
   <div class="surfed-banner" data-surfed-banner data-surfed-target="2026-11-29" hidden>
    <span class="surfed-check-icon" aria-hidden="true">✓</span>
-   <span class="surfed-banner-text" data-surfed-summary><strong>Logged today</strong> · Mac runs paused</span>
+   <span class="surfed-banner-text" data-surfed-summary><strong>Logged today</strong></span>
    <button type="button" class="surfed-undo-btn" data-surfed-undo>Undo</button>
   </div>
   <main id="forecast-main">
    <section class="forecast-day" data-day="2026-11-29" data-day-index="0"  aria-label="Sunday, 29 November 2026">
 
    <p class="c2-eyebrow">TODAY · SUN 29 NOV · CONFIDENCE MEDIUM</p>
-   <h1 class="c2-headline" id="page-title">Check the jetty.</h1>
+   <h1 class="c2-headline" id="page-title">Check Molho.</h1>
    <div data-active-hero-slot>
     <section class="recommendation" aria-label="Check cam decision">
     <article class="hero-card " data-hero-card data-spot-id="molhe-leste">
@@ -1227,7 +1228,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" data-hero-spot-title>Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -1623,7 +1624,7 @@ a { color: inherit; text-underline-offset: 3px; }
  </section><section class="forecast-day" data-day="2026-11-30" data-day-index="1" hidden aria-label="Monday, 30 November 2026">
 
    <p class="c2-eyebrow">TOMORROW · MON 30 NOV · CONFIDENCE HIGH</p>
-   <h1 class="c2-headline" id="day-1-title">Afternoon session in the bay.</h1>
+   <h1 class="c2-headline" id="day-1-title">Afternoon session at Cantinho.</h1>
    <div data-active-hero-slot>
     <section class="recommendation" aria-label="Go bodyboarding decision">
     <article class="hero-card " data-hero-card data-spot-id="cantinho">
@@ -1633,7 +1634,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -1649,7 +1650,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -1982,7 +1983,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -2204,7 +2205,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -2220,7 +2221,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -2426,7 +2427,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -2648,7 +2649,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -2870,7 +2871,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -3092,7 +3093,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -3314,7 +3315,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -3536,7 +3537,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -3552,7 +3553,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -3758,7 +3759,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -3774,7 +3775,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -3980,7 +3981,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -4202,7 +4203,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -4424,7 +4425,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -4440,7 +4441,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -4650,7 +4651,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -4666,7 +4667,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -4876,7 +4877,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -5102,7 +5103,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -5328,7 +5329,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -5554,7 +5555,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -5780,7 +5781,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6006,7 +6007,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6022,7 +6023,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -6232,7 +6233,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6248,7 +6249,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -6458,7 +6459,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6684,7 +6685,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6910,7 +6911,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -6926,7 +6927,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -7129,7 +7130,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -7145,7 +7146,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -7355,7 +7356,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -7581,7 +7582,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -7807,7 +7808,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -8033,7 +8034,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -8259,7 +8260,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -8485,7 +8486,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -8501,7 +8502,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -8711,7 +8712,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -8727,7 +8728,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -8930,7 +8931,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -9156,7 +9157,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -9382,7 +9383,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -9398,7 +9399,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -9597,7 +9598,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -9613,7 +9614,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -9812,7 +9813,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10027,7 +10028,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10242,7 +10243,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10457,7 +10458,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10672,7 +10673,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10887,7 +10888,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -10903,7 +10904,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -11102,7 +11103,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -11118,7 +11119,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -11317,7 +11318,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -11532,7 +11533,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -11747,7 +11748,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -11763,7 +11764,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -11973,7 +11974,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -11989,7 +11990,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -12199,7 +12200,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -12425,7 +12426,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -12651,7 +12652,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -12877,7 +12878,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -13103,7 +13104,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -13329,7 +13330,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -13345,7 +13346,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -13555,7 +13556,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -13571,7 +13572,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -13781,7 +13782,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -14007,7 +14008,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -14233,7 +14234,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -14249,7 +14250,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -14435,7 +14436,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -14451,7 +14452,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -14637,7 +14638,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -14839,7 +14840,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15041,7 +15042,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15243,7 +15244,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15445,7 +15446,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15647,7 +15648,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15663,7 +15664,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -15849,7 +15850,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -15865,7 +15866,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -16051,7 +16052,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -16253,7 +16254,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -16455,7 +16456,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -16471,7 +16472,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -16657,7 +16658,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -16673,7 +16674,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -16859,7 +16860,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17061,7 +17062,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17263,7 +17264,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17465,7 +17466,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17667,7 +17668,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17869,7 +17870,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -17885,7 +17886,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -18071,7 +18072,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -18087,7 +18088,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -18273,7 +18274,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -18470,7 +18471,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -18667,7 +18668,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -18869,7 +18870,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -18885,7 +18886,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -19071,7 +19072,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -19273,7 +19274,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -19475,7 +19476,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -19677,7 +19678,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -19879,7 +19880,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20081,7 +20082,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20097,7 +20098,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -20283,7 +20284,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20299,7 +20300,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -20485,7 +20486,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20687,7 +20688,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20889,7 +20890,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -20905,7 +20906,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -21091,7 +21092,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -21107,7 +21108,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 12:00</span>
      </div>
     </div>
@@ -21293,7 +21294,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -21495,7 +21496,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -21704,7 +21705,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -21906,7 +21907,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -22108,7 +22109,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -22310,7 +22311,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -22326,7 +22327,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -22512,7 +22513,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -22528,7 +22529,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 19:00</span>
      </div>
     </div>
@@ -22714,7 +22715,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -22911,7 +22912,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:31</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:31</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -23108,7 +23109,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -23124,7 +23125,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -23324,7 +23325,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -23540,7 +23541,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -23756,7 +23757,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -23772,7 +23773,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -23972,7 +23973,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -24188,7 +24189,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -24404,7 +24405,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -24620,7 +24621,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -24836,7 +24837,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25052,7 +25053,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25268,7 +25269,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25284,7 +25285,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -25484,7 +25485,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25500,7 +25501,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -25700,7 +25701,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cantinho da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25716,7 +25717,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -25916,7 +25917,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -25932,7 +25933,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -26128,7 +26129,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -26340,7 +26341,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -26552,7 +26553,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -26568,7 +26569,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -26764,7 +26765,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -26976,7 +26977,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -27188,7 +27189,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -27400,7 +27401,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -27612,7 +27613,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -27824,7 +27825,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -28036,7 +28037,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -28052,7 +28053,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -28248,7 +28249,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:15</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -28264,7 +28265,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -28460,7 +28461,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Molhe Leste</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~35 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -28476,7 +28477,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -28672,7 +28673,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -28688,7 +28689,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -28884,7 +28885,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -29096,7 +29097,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -29308,7 +29309,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -29324,7 +29325,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -29520,7 +29521,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -29732,7 +29733,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -29944,7 +29945,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -30156,7 +30157,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -30368,7 +30369,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -30580,7 +30581,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -30792,7 +30793,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -30808,7 +30809,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -31004,7 +31005,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -31020,7 +31021,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -31216,7 +31217,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Baleal</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:50</strong> · ~27 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -31232,7 +31233,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -31428,7 +31429,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -31444,7 +31445,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -31644,7 +31645,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:50</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -31860,7 +31861,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -32076,7 +32077,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -32092,7 +32093,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -32292,7 +32293,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -32508,7 +32509,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -32724,7 +32725,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -32940,7 +32941,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -33156,7 +33157,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -33372,7 +33373,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -33588,7 +33589,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -33604,7 +33605,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -33804,7 +33805,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -33820,7 +33821,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -34020,7 +34021,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Lagide</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:50</strong> · ~26 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -34036,7 +34037,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -34236,7 +34237,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -34441,7 +34442,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:50</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -34646,7 +34647,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -34851,7 +34852,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -34867,7 +34868,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -35056,7 +35057,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -35261,7 +35262,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -35466,7 +35467,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -35671,7 +35672,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -35876,7 +35877,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -36081,7 +36082,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -36286,7 +36287,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:50</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -36302,7 +36303,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -36491,7 +36492,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:20</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -36507,7 +36508,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -36696,7 +36697,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Meio da Baia</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:50</strong> · ~29 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -36712,7 +36713,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -36901,7 +36902,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -37106,7 +37107,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -37311,7 +37312,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -37516,7 +37517,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -37532,7 +37533,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -37721,7 +37722,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -37926,7 +37927,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38131,7 +38132,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38336,7 +38337,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38541,7 +38542,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38746,7 +38747,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38951,7 +38952,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:10</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -38967,7 +38968,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -39156,7 +39157,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:40</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -39172,7 +39173,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -39361,7 +39362,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Rey Cortico</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>16:10</strong> · ~7 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -39377,7 +39378,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -39566,7 +39567,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -39778,7 +39779,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>06:45</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -39990,7 +39991,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>07:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -40202,7 +40203,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>08:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -40218,7 +40219,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -40414,7 +40415,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>09:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -40626,7 +40627,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -40838,7 +40839,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41050,7 +41051,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41262,7 +41263,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>13:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41474,7 +41475,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41686,7 +41687,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:45</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41702,7 +41703,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -41898,7 +41899,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:15</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -41914,7 +41915,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -42110,7 +42111,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Cerro</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:45</strong> · ~32 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -42126,7 +42127,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -42322,7 +42323,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:00</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -42338,7 +42339,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -42527,7 +42528,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -42732,7 +42733,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -42937,7 +42938,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -42953,7 +42954,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -43142,7 +43143,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -43347,7 +43348,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>10:30</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -43552,7 +43553,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>11:30</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -43757,7 +43758,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>12:30</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -43962,7 +43963,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -44167,7 +44168,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>14:30</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -44372,7 +44373,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:00</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -44388,7 +44389,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -44577,7 +44578,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>15:30</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -44593,7 +44594,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -44782,7 +44783,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Pico da Mota</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
     <div class="hero-leave-row"><svg class="hero-car-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.2A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.8L18 17"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>Leave Vau by <strong>16:00</strong> · ~18 min drive</span></div>
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -44798,7 +44799,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -44987,7 +44988,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -45003,7 +45004,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -45203,7 +45204,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">07:30–08:45</p>
+    <p class="hero-window" aria-label="Session window">07:30 – 08:45</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -45419,7 +45420,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">08:00–09:30</p>
+    <p class="hero-window" aria-label="Session window">08:00 – 09:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -45635,7 +45636,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">09:00–10:30</p>
+    <p class="hero-window" aria-label="Session window">09:00 – 10:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -45651,7 +45652,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↓</strong>
+      <strong class="hero-metric-value">High–Mid ↓</strong>
       <span class="hero-metric-detail">L 13:00</span>
      </div>
     </div>
@@ -45851,7 +45852,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">10:00–11:30</p>
+    <p class="hero-window" aria-label="Session window">10:00 – 11:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -46067,7 +46068,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">11:00–12:30</p>
+    <p class="hero-window" aria-label="Session window">11:00 – 12:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -46283,7 +46284,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">12:00–13:30</p>
+    <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -46499,7 +46500,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">13:00–14:30</p>
+    <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -46715,7 +46716,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">14:00–15:30</p>
+    <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -46931,7 +46932,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">15:00–16:30</p>
+    <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -47147,7 +47148,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">15:30–16:45</p>
+    <p class="hero-window" aria-label="Session window">15:30 – 16:45</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -47163,7 +47164,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -47363,7 +47364,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">16:00–17:15</p>
+    <p class="hero-window" aria-label="Session window">16:00 – 17:15</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -47379,7 +47380,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Low–Mid ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -47579,7 +47580,7 @@ a { color: inherit; text-underline-offset: 3px; }
        </div>
    <div class="hero-panel">
     <h2 class="hero-spot-name" >Supertubos</h2>
-    <p class="hero-window" aria-label="Session window">16:30–17:30</p>
+    <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
 
     <div class="hero-divider" aria-hidden="true"></div>
     <div class="hero-metrics">
@@ -47595,7 +47596,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="hero-metric">
       <span class="hero-metric-label">Tide</span>
-      <strong class="hero-metric-value">Mid ↑</strong>
+      <strong class="hero-metric-value">Mid–High ↑</strong>
       <span class="hero-metric-detail">H 20:00</span>
      </div>
     </div>
@@ -48025,12 +48026,12 @@ a { color: inherit; text-underline-offset: 3px; }
       const strong = document.createElement('strong');
       strong.textContent = 'Logged today';
       if (saved.spotId === 'skipped') {
-        summaryEl.append(strong, ' · Checked & skipped · Mac runs paused');
+        summaryEl.append(strong, ' · Checked & skipped');
       } else if (saved.spotName) {
         const starPart = saved.stars ? ` · ${saved.stars}★` : '';
-        summaryEl.append(strong, ` · ${saved.spotName}${starPart} · Mac runs paused`);
+        summaryEl.append(strong, ` · ${saved.spotName}${starPart}`);
       } else {
-        summaryEl.append(strong, ' · Mac runs paused');
+        summaryEl.append(strong);
       }
     }
     if (isSurfed && autoSwitch && secondDate) setDay(secondDate);
