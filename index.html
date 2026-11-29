@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="theme-color" content="#F6E7DC"><meta name="apple-mobile-web-app-capable" content="yes"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><title>Bodyboard · Sunday, 29 November 2026</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><style>:root {
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="theme-color" content="#F6E7DC"><meta name="apple-mobile-web-app-capable" content="yes"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><title>Bodyboard · Sunday, 29 November 2026</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><style>:root {
   color-scheme: light;
   --sand: #F6E7DC;
   --sand-2: #EBD5C6;
@@ -25,7 +25,7 @@
   --radius-btn: 16px;
   --radius-chip: 10px;
   --radius-pill: 999px;
-  --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-display: 'Big Shoulders Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
   --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
 }
 
@@ -80,9 +80,9 @@ a { color: inherit; text-underline-offset: 3px; }
 }
 .brand {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 15px;
-  letter-spacing: 0.02em;
+  font-weight: 900;
+  font-size: 22px;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--ink);
@@ -200,10 +200,11 @@ a { color: inherit; text-underline-offset: 3px; }
 }
 .c2-headline {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 31px;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  font-weight: 900;
+  font-size: 42px;
+  line-height: 0.94;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
   color: var(--ink);
   padding: 2px 20px 18px;
   text-wrap: balance;
@@ -218,7 +219,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .hero-card {
   border-radius: var(--radius-hero);
   overflow: hidden;
-  background: var(--coral);
+  background: linear-gradient(180deg, #EE6B43 0%, #E35D35 100%);
   color: var(--ink);
   transition: opacity 0.2s ease;
 }
@@ -283,21 +284,26 @@ a { color: inherit; text-underline-offset: 3px; }
 }
 .hero-spot-name {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 24px;
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  color: inherit;
+  font-weight: 900;
+  font-size: 30px;
+  line-height: 0.98;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: #FFF8F2;
 }
 .hero-window {
   font-family: var(--font-display);
-  font-weight: 800;
-  font-size: clamp(30px, 8.6vw, 36px);
-  line-height: 1.04;
-  letter-spacing: -0.025em;
+  font-weight: 900;
+  font-size: 46px;
+  line-height: 0.96;
+  letter-spacing: 0.01em;
   margin-top: 4px;
-  color: inherit;
+  color: #FFF8F2;
   white-space: nowrap;
+}
+.hero-card--skip .hero-spot-name,
+.hero-card--skip .hero-window {
+  color: var(--ink);
 }
 .hero-leave-row {
   margin-top: 12px;
@@ -851,11 +857,11 @@ a { color: inherit; text-underline-offset: 3px; }
 }
 .checkin-sentence {
   margin: 0;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 700;
-  font-size: clamp(22px, 6.2vw, 26px);
-  line-height: 1.44;
-  letter-spacing: -0.025em;
+  font-size: clamp(21px, 5.8vw, 24px);
+  line-height: 1.48;
+  letter-spacing: -0.02em;
   color: var(--ink);
 }
 .checkin-slot {
