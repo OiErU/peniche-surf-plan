@@ -201,13 +201,15 @@ a { color: inherit; text-underline-offset: 3px; }
 .c2-headline {
   font-family: var(--font-display);
   font-weight: 900;
-  font-size: 42px;
-  line-height: 0.94;
+  font-size: clamp(30px, 9.2vw, 39px);
+  line-height: 1.02;
   letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--ink);
-  padding: 2px 20px 18px;
-  text-wrap: balance;
+  padding: 2px 20px 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: opacity 0.16s ease, transform 0.16s ease;
 }
 .c2-headline.is-changing {
@@ -1622,12 +1624,12 @@ a { color: inherit; text-underline-offset: 3px; }
    <section class="forecast-day" data-day="2026-11-30" data-day-index="0"  aria-label="Monday, 30 November 2026">
 
    <p class="c2-eyebrow">TODAY · MON 30 NOV · CONFIDENCE HIGH</p>
-   <h1 class="c2-headline" id="page-title">After-work hit at Molho.</h1>
+   <h1 class="c2-headline" id="page-title">After work @ Molho.</h1>
    <div data-active-hero-slot>
     <section class="recommendation hero-deck-section" aria-label="Top 3 recommended spots">
    <div class="hero-deck-wrap">
     <div class="hero-deck-stage" data-hero-deck data-day-index="0" data-deck-count="3" data-deck-active="0">
-     <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="After-work hit at Molho." data-deck-card="0" data-deck-offset="0" aria-hidden="false">
+     <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="After work @ Molho." data-deck-card="0" data-deck-offset="0" aria-hidden="false">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#1</span><span class="hero-edge-score">87</span></div>
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" fetchpriority="high" width="640" height="440">
@@ -1668,7 +1670,7 @@ a { color: inherit; text-underline-offset: 3px; }
      <button type="button" class="hero-btn hero-btn--secondary" data-jump-live-cam aria-label="Live cam: 6 out"><svg class="hero-cam-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="13.5" height="11" rx="2.5"/><path d="m16 10.2 5.5-3.2v10L16 13.8Z"/></svg><span>6 out</span></button>
     </div>
    </div>
-  </article><article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal." data-deck-card="1" data-deck-offset="1" aria-hidden="true">
+  </article><article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Quick lunch @ Baleal." data-deck-card="1" data-deck-offset="1" aria-hidden="true">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#2</span><span class="hero-edge-score">80</span></div>
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -1709,7 +1711,7 @@ a { color: inherit; text-underline-offset: 3px; }
      <button type="button" class="hero-btn hero-btn--secondary" data-jump-live-cam aria-label="Live cam: 15 out"><svg class="hero-cam-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6.5" width="13.5" height="11" rx="2.5"/><path d="m16 10.2 5.5-3.2v10L16 13.8Z"/></svg><span>15 out</span></button>
     </div>
    </div>
-  </article><article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="After-work hit at Lagide." data-deck-card="2" data-deck-offset="2" aria-hidden="true">
+  </article><article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="After work @ Lagide." data-deck-card="2" data-deck-offset="2" aria-hidden="true">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#3</span><span class="hero-edge-score">78</span></div>
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -2103,12 +2105,12 @@ a { color: inherit; text-underline-offset: 3px; }
  </section><section class="forecast-day" data-day="2026-12-01" data-day-index="1" hidden aria-label="Tuesday, 1 December 2026">
 
    <p class="c2-eyebrow">TOMORROW · TUE 1 DEC · CONFIDENCE HIGH</p>
-   <h1 class="c2-headline" id="day-1-title">First light at Cantinho.</h1>
+   <h1 class="c2-headline" id="day-1-title">Offshore @ Cantinho.</h1>
    <div data-active-hero-slot>
     <section class="recommendation hero-deck-section" aria-label="Top 3 recommended spots">
    <div class="hero-deck-wrap">
     <div class="hero-deck-stage" data-hero-deck data-day-index="1" data-deck-count="3" data-deck-active="0">
-     <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="First light at Cantinho." data-deck-card="0" data-deck-offset="0" aria-hidden="false">
+     <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Offshore @ Cantinho." data-deck-card="0" data-deck-offset="0" aria-hidden="false">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#1</span><span class="hero-edge-score">84</span></div>
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -2146,7 +2148,7 @@ a { color: inherit; text-underline-offset: 3px; }
     </div>
 
    </div>
-  </article><article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="After-work hit at Meio da Baia." data-deck-card="1" data-deck-offset="1" aria-hidden="true">
+  </article><article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Pack for Meio da Baia." data-deck-card="1" data-deck-offset="1" aria-hidden="true">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#2</span><span class="hero-edge-score">83</span></div>
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -2184,7 +2186,7 @@ a { color: inherit; text-underline-offset: 3px; }
     </div>
 
    </div>
-  </article><article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="First light at Lagide." data-deck-card="2" data-deck-offset="2" aria-hidden="true">
+  </article><article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Early hit @ Lagide." data-deck-card="2" data-deck-offset="2" aria-hidden="true">
    <div class="hero-edge-peek" aria-hidden="true"><span class="hero-edge-rank">#3</span><span class="hero-edge-score">81</span></div>
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -2531,7 +2533,7 @@ a { color: inherit; text-underline-offset: 3px; }
   </div>
  </div>
  <template id="spot-hero-0-molhe-leste"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Clean walls at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Clean walls @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -4709,7 +4711,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-8-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Late-day run at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Late hit @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -4951,7 +4953,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-9-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Clean walls at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Molho is firing.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -5193,7 +5195,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-10-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Clean walls at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Clean walls @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -5435,7 +5437,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-0-baleal"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Solid Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -5670,7 +5672,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-11-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Early session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Dawn patrol @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -5912,7 +5914,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-12-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Clean morning at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Solid Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -6154,7 +6156,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-13-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Firing morning at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Clean walls @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -6396,7 +6398,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-14-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning walls at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -6638,7 +6640,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-15-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -6873,7 +6875,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-16-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Solid Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -7108,7 +7110,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-17-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch break at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Solid Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -7343,7 +7345,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-18-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -7578,7 +7580,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-19-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="After-work hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Late hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -7813,7 +7815,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-20-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Afternoon session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="After work @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -8048,7 +8050,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-21-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Afternoon session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Pack for Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -8290,7 +8292,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-0-lagide"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Late-day run at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Pack for Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -9274,7 +9276,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-25-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Clean morning at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Punchy Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -9520,7 +9522,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-26-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch break at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Midday @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -9766,7 +9768,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-27-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Quick lunch @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -10012,7 +10014,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-28-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Midday hit at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch hit @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -10996,7 +10998,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-32-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Late-day run at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Pack for Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -11242,7 +11244,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-0-cantinho"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Afternoon session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Tucked in @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -11488,7 +11490,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-33-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Early session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Offshore @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -11734,7 +11736,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-34-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Mid-morning hit at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Early run @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -13948,7 +13950,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-0-43-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Afternoon session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Tucked in @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -27886,7 +27888,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-cantinho"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Dawn patrol at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Clean walls @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -28120,7 +28122,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-0-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Dawn patrol at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Clean walls @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -28354,7 +28356,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-1-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Early session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="First light @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -28588,7 +28590,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-2-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Mid-morning hit at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Morning @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -28822,7 +28824,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-3-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Firing morning at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Morning @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -29056,7 +29058,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-4-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Morning walls at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Morning @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -29992,7 +29994,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-8-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Midday hit at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Quick lunch @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -30226,7 +30228,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-9-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="After-work hit at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Offshore @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -30460,7 +30462,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-10-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Afternoon session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Offshore @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -30694,7 +30696,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-11-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Afternoon session at Cantinho.">
+    <article class="hero-card " data-hero-card data-spot-id="cantinho" data-card-headline="Late hit @ Cantinho.">
 
    <div class="hero-media">
         <img src="images/spots/cantinho.jpg" alt="Photo of Cantinho da Baia surf spot" loading="lazy" width="640" height="440">
@@ -30928,7 +30930,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-meio-da-baia"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Afternoon session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -31151,7 +31153,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-12-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Dawn patrol at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Early hit @ Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -31374,7 +31376,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-13-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Early session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Dawn patrol @ Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -31597,7 +31599,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-14-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Mid-morning hit at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Morning @ Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -31820,7 +31822,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-15-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Morning session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -32043,7 +32045,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-16-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Morning window at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Morning @ Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -32266,7 +32268,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-17-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Lunch session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -32489,7 +32491,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-18-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Midday hit at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Solid Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -32712,7 +32714,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-19-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Lunch break at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -32935,7 +32937,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-20-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Midday hit at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -33158,7 +33160,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-21-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="After-work hit at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Pack for Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -33381,7 +33383,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-22-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Afternoon session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -33604,7 +33606,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-23-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Afternoon session at Meio da Baia.">
+    <article class="hero-card " data-hero-card data-spot-id="meio-da-baia" data-card-headline="Punchy Meio da Baia.">
 
    <div class="hero-media">
         <img src="images/spots/meio-da-baia.jpg" alt="Photo of Meio da Baia surf spot" loading="lazy" width="640" height="440">
@@ -33827,7 +33829,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-lagide"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Early session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Dawn patrol @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -34061,7 +34063,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-24-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Early session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Dawn patrol @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -34295,7 +34297,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-25-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="First light at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Early hit @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -35231,7 +35233,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-29-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch break at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch hit @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -35465,7 +35467,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-30-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Midday @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -35699,7 +35701,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-31-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Midday hit at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Quick lunch @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -35933,7 +35935,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-32-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Lunch session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Midday @ Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -36167,7 +36169,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-33-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Afternoon session at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Punchy Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -36401,7 +36403,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-34-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Late-day run at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Pack for Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -36635,7 +36637,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-35-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Late-day run at Lagide.">
+    <article class="hero-card " data-hero-card data-spot-id="lagide" data-card-headline="Solid Lagide.">
 
    <div class="hero-media">
         <img src="images/spots/lagide.jpg" alt="Photo of Lagide surf spot" loading="lazy" width="640" height="440">
@@ -36869,7 +36871,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-almagreira"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="almagreira" data-card-headline="After-work hit at Pico da Mota.">
+    <article class="hero-card " data-hero-card data-spot-id="almagreira" data-card-headline="Pack for Pico da Mota.">
 
    <div class="hero-media">
         <img src="images/spots/almagreira.jpg" alt="Photo of Pico da Mota surf spot" loading="lazy" width="640" height="440">
@@ -39545,7 +39547,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-47-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="almagreira" data-card-headline="After-work hit at Pico da Mota.">
+    <article class="hero-card " data-hero-card data-spot-id="almagreira" data-card-headline="Pack for Pico da Mota.">
 
    <div class="hero-media">
         <img src="images/spots/almagreira.jpg" alt="Photo of Pico da Mota surf spot" loading="lazy" width="640" height="440">
@@ -39768,7 +39770,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-baleal"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Dawn patrol at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="First light @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -39998,7 +40000,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-48-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Dawn patrol at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="First light @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -40228,7 +40230,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-49-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Early session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="First light @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -40458,7 +40460,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-50-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Mid-morning hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -40688,7 +40690,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-51-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -40918,7 +40920,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-52-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning window at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Morning hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -41148,7 +41150,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-53-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Quick lunch @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -41378,7 +41380,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-54-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -41608,7 +41610,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-55-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch break at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Lunch hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -41838,7 +41840,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-56-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Midday hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Quick lunch @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -42068,7 +42070,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-57-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="After-work hit at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Late hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -42298,7 +42300,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-58-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Afternoon session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Late hit @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -42528,7 +42530,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-59-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="Afternoon session at Baleal.">
+    <article class="hero-card " data-hero-card data-spot-id="baleal" data-card-headline="After work @ Baleal.">
 
    <div class="hero-media">
         <img src="images/spots/baleal.jpg" alt="Photo of Baleal surf spot" loading="lazy" width="640" height="440">
@@ -42758,7 +42760,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-cerro"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Late-day run at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Pack for Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -42988,7 +42990,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-60-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Early session at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Dawn patrol @ Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -44598,7 +44600,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-67-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Midday hit at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Quick lunch @ Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -44828,7 +44830,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-68-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Lunch session at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Solid Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -45058,7 +45060,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-69-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Afternoon session at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Pack for Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -45288,7 +45290,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-70-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Late-day run at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="After work @ Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -45518,7 +45520,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-71-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Late-day run at Cerro.">
+    <article class="hero-card " data-hero-card data-spot-id="cerro" data-card-headline="Pack for Cerro.">
 
    <div class="hero-media">
         <img src="images/spots/cerro.jpg" alt="Photo of Cerro surf spot" loading="lazy" width="640" height="440">
@@ -45748,7 +45750,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="spot-hero-1-molhe-leste"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Lunch session at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Midday @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -46898,7 +46900,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-76-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Mid-morning hit at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Morning hit @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -47128,7 +47130,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-77-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Midday hit at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Lunch hit @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -47358,7 +47360,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-78-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Lunch session at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Midday @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
@@ -47588,7 +47590,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </details>
   </div>
    </div></template><template id="win-1-79-hero"><section class="recommendation" aria-label="Go bodyboarding decision">
-    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Lunch break at Molho.">
+    <article class="hero-card " data-hero-card data-spot-id="molhe-leste" data-card-headline="Lunch hit @ Molho.">
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
