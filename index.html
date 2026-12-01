@@ -1390,6 +1390,44 @@ a { color: inherit; text-underline-offset: 3px; }
   text-underline-offset: 3px;
   cursor: pointer;
 }
+.checkin-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.checkin-mode-seg,
+.checkin-day-seg {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--sand);
+  gap: 2px;
+}
+.checkin-seg-btn,
+.checkin-day-btn {
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.checkin-seg-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--sand);
+}
+.checkin-day-btn[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(43, 26, 20, 0.1);
+}
+.history-thumb-typo.is-skipped {
+  background: linear-gradient(155deg, #F8E8D8 0%, #ECC9AC 100%);
+  border-color: rgba(179, 73, 42, 0.24);
+}
 .checkin-trigger-row {
   display: flex;
   justify-content: center;
@@ -2931,17 +2969,32 @@ a { color: inherit; text-underline-offset: 3px; }
    </div>
    </div>
    <div class="below-fold"><div class="checkin-trigger-row">
-   <button type="button" class="surfed-btn" data-surfed-toggle="2026-12-01" aria-expanded="false">Mark surfed today</button>
+   <button type="button" class="surfed-btn" data-surfed-toggle="2026-12-01" aria-expanded="false">Log session or skip</button>
   </div>
-  <section class="checkin-card" data-checkin-panel data-checkin-date="2026-12-01" data-recommended-spot="cantinho" data-recommended-name="Cantinho da Baia" data-window-end="17:30" hidden aria-label="End-of-session check-in">
-   <p class="checkin-eyebrow">Today's log · tap any word to change it</p>
-   <p class="checkin-sentence">
+  <section class="checkin-card" data-checkin-panel data-checkin-date="2026-12-01" data-checkin-today="2026-12-01" data-checkin-yesterday="2026-11-30" data-checkin-mode-state="surfed" data-recommended-spot="cantinho" data-recommended-name="Cantinho da Baia" data-window-end="17:30" hidden aria-label="End-of-session check-in">
+   <div class="checkin-controls-row">
+    <div class="checkin-mode-seg" role="group" aria-label="Session outcome">
+     <button type="button" class="checkin-seg-btn" data-checkin-mode="surfed" aria-pressed="true">I surfed</button>
+     <button type="button" class="checkin-seg-btn" data-checkin-mode="skipped" aria-pressed="false">I skipped</button>
+    </div>
+    <div class="checkin-day-seg" role="group" aria-label="Session day">
+     <button type="button" class="checkin-day-btn" data-checkin-day="today" aria-pressed="true">Today</button>
+     <button type="button" class="checkin-day-btn" data-checkin-day="yesterday" aria-pressed="false">Yesterday</button>
+    </div>
+   </div>
+   <p class="checkin-eyebrow" data-checkin-eyebrow>Today's log · tap any word to change it</p>
+   <p class="checkin-sentence" data-checkin-sentence="surfed">
     I surfed <button type="button" class="checkin-slot" data-checkin-slot="spot" aria-expanded="false">Cantinho da Baia</button>.
     It was <button type="button" class="checkin-slot" data-checkin-slot="rating" aria-expanded="false">fun ★★★★</button>,
     I caught <button type="button" class="checkin-slot" data-checkin-slot="waves" aria-expanded="false">10–15</button> waves
     and it was <button type="button" class="checkin-slot" data-checkin-slot="conditions" aria-expanded="false">clean peelers &amp; fun</button>.
    </p>
-   <div class="checkin-picker" data-checkin-picker="spot" hidden role="group" aria-label="Spot surfed">
+   <p class="checkin-sentence" data-checkin-sentence="skipped" hidden>
+    I checked <button type="button" class="checkin-slot" data-checkin-slot="spot" aria-expanded="false">Cantinho da Baia</button> and skipped —
+    the call felt <button type="button" class="checkin-slot" data-checkin-slot="grade" aria-expanded="false">too optimistic</button>
+    because of <button type="button" class="checkin-slot" data-checkin-slot="reasons" aria-expanded="false">no power &amp; too flat / slow</button>.
+   </p>
+   <div class="checkin-picker" data-checkin-picker="spot" hidden role="group" aria-label="Spot">
     <div class="checkin-picker-head">
      <span class="checkin-picker-label">Spot</span>
      <span class="checkin-picker-meta">Tap to pick</span>
@@ -2977,11 +3030,28 @@ a { color: inherit; text-underline-offset: 3px; }
      <button type="button" class="checkin-option" data-checkin-tag="Clean peelers" aria-pressed="true"><span>clean peelers</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Glassy" aria-pressed="false"><span>glassy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Wedges" aria-pressed="false"><span>wedges</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Tubes" aria-pressed="false"><span>tubes</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Ramps" aria-pressed="false"><span>ramps</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Punchy" aria-pressed="false"><span>punchy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Fun" aria-pressed="true"><span>fun</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Offshore" aria-pressed="false"><span>offshore</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too big" aria-pressed="false"><span>too big</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too small" aria-pressed="false"><span>too small</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Too windy" aria-pressed="false"><span>too windy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Closeouts" aria-pressed="false"><span>closeouts</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Clumping" aria-pressed="false"><span>clumping</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Crowded" aria-pressed="false"><span>crowded</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Empty" aria-pressed="false"><span>empty</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-tag="Heavy" aria-pressed="false"><span>heavy</span><span class="checkin-check" aria-hidden="true">✓</span></button>
     </div>
    </div>
+   <div class="checkin-picker" data-checkin-picker="grade" hidden role="group" aria-label="Forecast call grade">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">How was the forecast call?</span>
+     <span class="checkin-picker-meta">Calibrates future calls</span>
+    </div>
+    <div class="checkin-picker-grid is-1col">
+     <button type="button" class="checkin-option" data-checkin-grade="overrated" data-grade-label="too optimistic" aria-pressed="true"><span>too optimistic</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-grade="bit-off" data-grade-label="a bit off" aria-pressed="false"><span>a bit off</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-grade="fair" data-grade-label="fair call" aria-pressed="false"><span>fair call</span><span class="checkin-check" aria-hidden="true">✓</span></button>
+    </div>
+   </div>
+   <div class="checkin-picker" data-checkin-picker="reasons" hidden role="group" aria-label="Why you skipped">
+    <div class="checkin-picker-head">
+     <span class="checkin-picker-label">Why I skipped</span>
+     <span class="checkin-picker-meta" data-checkin-reason-count>2 of 3 picked</span>
+    </div>
+    <div class="checkin-picker-grid is-2col">
+     <button type="button" class="checkin-option" data-checkin-reason="No power" aria-pressed="true"><span>no power</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Too flat / slow" aria-pressed="true"><span>too flat / slow</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Not breaking" aria-pressed="false"><span>not breaking</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Closeouts" aria-pressed="false"><span>closeouts</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Blown out" aria-pressed="false"><span>blown out</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Too crowded" aria-pressed="false"><span>too crowded</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Too heavy" aria-pressed="false"><span>too heavy</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-reason="Work / no time" aria-pressed="false"><span>work / no time</span><span class="checkin-check" aria-hidden="true">✓</span></button>
+    </div>
+   </div>
    <div class="checkin-actions">
-    <a class="checkin-save-btn" data-checkin-sync href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-12-01%20%7C%20spot%3Acantinho%20%7C%20stars%3A4%20%7C%20waves%3A10-15&amp;body=date%3A%202026-12-01%0Arecommended_spot%3A%20cantinho%0Aactual_spot%3A%20cantinho%0Aoverride%3A%20false%0Astars%3A%204%0Awaves%3A%2010-15%0Atags%3A%20Clean%20peelers%2C%20Fun" target="_blank" rel="noopener">Save &amp; pause Mac runs</a>
+    <a class="checkin-save-btn" data-checkin-sync href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-12-01%20%7C%20spot%3Acantinho%20%7C%20stars%3A4%20%7C%20waves%3A10-15&amp;body=date%3A%202026-12-01%0Aoutcome%3A%20surfed%0Arecommended_spot%3A%20cantinho%0Aactual_spot%3A%20cantinho%0Aoverride%3A%20false%0Astars%3A%204%0Awaves%3A%2010-15%0Atags%3A%20Clean%20peelers%2C%20Fun" target="_blank" rel="noopener">Save &amp; pause Mac runs</a>
    </div>
    <div class="checkin-footer-links">
-    <a class="checkin-text-link" data-checkin-skip data-checkin-spot="skipped" data-spot-label="Checked &amp; skipped" href="https://github.com/OiErU/peniche-surf-plan/issues/new?title=surfed%3A2026-12-01%20%7C%20spot%3Askipped&amp;body=date%3A%202026-12-01%0Arecommended_spot%3A%20cantinho%0Aactual_spot%3A%20skipped%0Aoverride%3A%20false" target="_blank" rel="noopener">I checked and skipped</a>
     <button type="button" class="checkin-text-link" data-checkin-local>Hide Today</button>
    </div>
   </section></div>
@@ -3577,14 +3647,14 @@ a { color: inherit; text-underline-offset: 3px; }
       <span class="spot-tile-window">12:20–13:20</span>
       <span class="spot-tile-reason">Too big</span>
      </div>
-    </button><button type="button" class="spot-tile spot-tile--skip" data-spot-tile="molhe-leste" data-day-idx="1" aria-pressed="false"  aria-label="Molhe Leste, score 45, too small">
+    </button><button type="button" class="spot-tile spot-tile--skip" data-spot-tile="molhe-leste" data-day-idx="1" aria-pressed="false"  aria-label="Molhe Leste, score 44, too small">
      <div class="spot-tile-media">
       <img src="images/spots/molhe-leste.jpg" alt="" loading="lazy" width="300" height="184">
      </div>
      <div class="spot-tile-body">
       <div class="spot-tile-top">
        <span class="spot-tile-name">Molhe Leste</span>
-       <span class="spot-tile-score">45</span>
+       <span class="spot-tile-score">44</span>
       </div>
       <span class="spot-tile-window">12:20–13:20</span>
       <span class="spot-tile-reason">too small</span>
@@ -30351,7 +30421,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -30609,7 +30679,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">TODAY I’d say go for an after-work session at Cantinho da Baia (aiming for the 16:30 start).</p>
-    <p class="why-slot-compare">Lunch edges After-work (+34 pts with more swell).</p>
+    <p class="why-slot-compare">Lunch edges After-work (+35 pts with more swell).</p>
     <div class="why-providers" aria-label="Forecast provider ratings">
      <span class="why-providers-label">Forecast sources</span>
      <div class="why-provider-grid">
@@ -30625,7 +30695,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, SE 16 km/h</span><span class="why-factor-pts">+4</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -30668,9 +30738,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -31178,9 +31248,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -31688,9 +31758,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -31874,7 +31944,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -32155,7 +32225,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 18 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -32198,9 +32268,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -32384,7 +32454,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -32658,7 +32728,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+6</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -32701,9 +32771,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -32887,7 +32957,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -33161,7 +33231,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, SE 16 km/h</span><span class="why-factor-pts">+4</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -33204,9 +33274,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -33390,7 +33460,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -33648,7 +33718,7 @@ a { color: inherit; text-underline-offset: 3px; }
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">TODAY I’d say go for an after-work session at Cantinho da Baia (aiming for the 16:30 start).</p>
-    <p class="why-slot-compare">Lunch edges After-work (+34 pts with more swell).</p>
+    <p class="why-slot-compare">Lunch edges After-work (+35 pts with more swell).</p>
     <div class="why-providers" aria-label="Forecast provider ratings">
      <span class="why-providers-label">Forecast sources</span>
      <div class="why-provider-grid">
@@ -33664,7 +33734,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, SE 16 km/h</span><span class="why-factor-pts">+4</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -33707,9 +33777,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -33893,7 +33963,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -34167,7 +34237,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Size</strong> · bodyboard size, 0.6–0.9 m</span><span class="why-factor-pts">+22</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#D7BBAE" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+6</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -34210,9 +34280,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -34396,7 +34466,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -34670,7 +34740,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, SE 17 km/h</span><span class="why-factor-pts">+3</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -34713,9 +34783,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -34899,7 +34969,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">9 of 14</strong>
+      <strong class="memory-perf-num">9 of 15</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -35173,7 +35243,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <ul class="why-factors">
      <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, SE 16 km/h</span><span class="why-factor-pts">+4</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -35216,9 +35286,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-0-64" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -35343,7 +35413,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">41 · skip</span>
+        <span class="hero-score-pill">40 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -35351,7 +35421,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 41 out of 100">41</div>
+     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -35402,7 +35472,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -35656,7 +35726,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">41 / 100</span>
+    <span class="c2-card-score">40 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">TODAY I’d say go for an after-work session at Cantinho da Baia (aiming for the 16:30 start).</p>
@@ -35671,12 +35741,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:43%;background:#2B1A14"></span><span style="width:30%;background:#F47A55"></span><span style="width:26%;background:#E9A27F"></span>
+     <span style="width:41%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:27%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 16 km/h</span><span class="why-factor-pts">+6</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 13 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 16 km/h</span><span class="why-factor-pts">+6</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 17 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -35719,9 +35789,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-0-64" aria-pressed="true" aria-label="Molhe Leste, 16:00 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-0-64" aria-pressed="true" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -35765,11 +35835,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-0-64-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>41 / 100</span></summary>
+    <summary>Score breakdown <span>40 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+6.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>41 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+6.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -35846,7 +35916,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">41 · skip</span>
+        <span class="hero-score-pill">40 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -35854,7 +35924,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 41 out of 100">41</div>
+     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -35905,7 +35975,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -36166,7 +36236,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">41 / 100</span>
+    <span class="c2-card-score">40 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">TODAY I’d say go for an after-work session at Cantinho da Baia (aiming for the 16:30 start).</p>
@@ -36181,12 +36251,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:46%;background:#2B1A14"></span><span style="width:29%;background:#F47A55"></span><span style="width:25%;background:#E9A27F"></span>
+     <span style="width:43%;background:#2B1A14"></span><span style="width:30%;background:#F47A55"></span><span style="width:26%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 16 km/h</span><span class="why-factor-pts">+6</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 16 km/h</span><span class="why-factor-pts">+6</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (83) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -36229,9 +36299,9 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">39</span>
        <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-0-65" aria-pressed="true" aria-label="Molhe Leste, 16:30 to 17:30, score 41 (below average)">
-       <span class="bar-score">41</span>
-       <span class="bar-track"><span class="bar-fill" style="height:41%;background:rgb(210, 117, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-0-65" aria-pressed="true" aria-label="Molhe Leste, 16:30 to 17:30, score 40 (below average)">
+       <span class="bar-score">40</span>
+       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
@@ -36275,11 +36345,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-0-65-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>41 / 100</span></summary>
+    <summary>Score breakdown <span>40 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+6.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>41 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+6.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -88829,7 +88899,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">45 · skip</span>
+        <span class="hero-score-pill">44 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -88837,7 +88907,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">12:20 – 13:20</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 45 out of 100">45</div>
+     <div class="hero-big-grade" aria-label="Score 44 out of 100">44</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -88885,7 +88955,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -89146,7 +89216,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">45 / 100</span>
+    <span class="c2-card-score">44 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (lunch) is too small and soft.</p>
@@ -89161,12 +89231,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:43%;background:#2B1A14"></span><span style="width:39%;background:#F47A55"></span><span style="width:18%;background:#E9A27F"></span>
+     <span style="width:44%;background:#2B1A14"></span><span style="width:37%;background:#F47A55"></span><span style="width:19%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 17 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -89189,34 +89259,34 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">33</span>
        <span class="bar-track"><span class="bar-fill" style="height:33%;background:rgb(201, 100, 76)"></span></span>
        <span class="bar-hour">10</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-91" aria-pressed="false" aria-label="Molhe Leste, 11:00 to 12:30, score 44 (below average)">
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-91" aria-pressed="true" aria-label="Molhe Leste, 11:00 to 12:30, score 44 (below average)">
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-92" aria-pressed="true" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -89255,11 +89325,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="spot-bottom-1-molhe-leste"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>45 / 100</span></summary>
+    <summary>Score breakdown <span>44 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>45 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>44 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -89681,7 +89751,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 08:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 08:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-88" aria-pressed="true" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -89700,30 +89770,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -90188,7 +90258,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 09:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 09:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -90207,30 +90277,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -90695,7 +90765,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 10:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 10:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -90714,30 +90784,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -91202,7 +91272,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 11:00 · Reset</button>
+    <span class="c2-card-sub">Molhe Leste</span>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -91221,30 +91291,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -91364,7 +91434,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">45 · skip</span>
+        <span class="hero-score-pill">44 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -91372,7 +91442,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">12:00 – 13:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 45 out of 100">45</div>
+     <div class="hero-big-grade" aria-label="Score 44 out of 100">44</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -91420,7 +91490,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -91681,7 +91751,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">45 / 100</span>
+    <span class="c2-card-score">44 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (lunch) is too small and soft.</p>
@@ -91696,12 +91766,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:44%;background:#2B1A14"></span><span style="width:37%;background:#F47A55"></span><span style="width:19%;background:#E9A27F"></span>
+     <span style="width:46%;background:#2B1A14"></span><span style="width:35%;background:#F47A55"></span><span style="width:19%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 17 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -91709,7 +91779,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <span class="c2-card-sub">Molhe Leste</span>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 12:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -91728,30 +91798,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-92" aria-pressed="true" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-92" aria-pressed="true" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -91790,11 +91860,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-92-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>45 / 100</span></summary>
+    <summary>Score breakdown <span>44 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>45 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>44 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -91871,7 +91941,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">45 · skip</span>
+        <span class="hero-score-pill">44 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -91879,7 +91949,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">12:20 – 13:20</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 45 out of 100">45</div>
+     <div class="hero-big-grade" aria-label="Score 44 out of 100">44</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -91927,7 +91997,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -92188,7 +92258,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">45 / 100</span>
+    <span class="c2-card-score">44 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (lunch) is too small and soft.</p>
@@ -92203,12 +92273,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:43%;background:#2B1A14"></span><span style="width:39%;background:#F47A55"></span><span style="width:18%;background:#E9A27F"></span>
+     <span style="width:44%;background:#2B1A14"></span><span style="width:37%;background:#F47A55"></span><span style="width:19%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · mid falling</span><span class="why-factor-pts">+12</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 17 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -92216,7 +92286,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 12:20 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 12:20 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -92235,30 +92305,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-93" aria-pressed="true" aria-label="Molhe Leste, 12:20 to 13:20, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-93" aria-pressed="true" aria-label="Molhe Leste, 12:20 to 13:20, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:20</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -92297,11 +92367,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-93-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>45 / 100</span></summary>
+    <summary>Score breakdown <span>44 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>45 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+12.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>44 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -92378,7 +92448,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">40 · skip</span>
+        <span class="hero-score-pill">39 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -92386,7 +92456,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">13:00 – 14:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
+     <div class="hero-big-grade" aria-label="Score 39 out of 100">39</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -92434,7 +92504,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -92695,7 +92765,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">40 / 100</span>
+    <span class="c2-card-score">39 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (lunch) is too small and soft.</p>
@@ -92710,12 +92780,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:45%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:23%;background:#E9A27F"></span>
+     <span style="width:43%;background:#2B1A14"></span><span style="width:33%;background:#F47A55"></span><span style="width:24%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 17 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -92723,7 +92793,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 13:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 13:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -92742,30 +92812,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-94" aria-pressed="true" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-94" aria-pressed="true" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -92804,11 +92874,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-94-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>40 / 100</span></summary>
+    <summary>Score breakdown <span>39 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>39 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -92885,7 +92955,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">40 · skip</span>
+        <span class="hero-score-pill">39 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -92893,7 +92963,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">14:00 – 15:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
+     <div class="hero-big-grade" aria-label="Score 39 out of 100">39</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -92941,7 +93011,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -93202,7 +93272,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">40 / 100</span>
+    <span class="c2-card-score">39 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (afternoon) is too small and soft.</p>
@@ -93217,12 +93287,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:45%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:23%;background:#E9A27F"></span>
+     <span style="width:43%;background:#2B1A14"></span><span style="width:33%;background:#F47A55"></span><span style="width:24%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -93230,7 +93300,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 14:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 14:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -93249,30 +93319,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-95" aria-pressed="true" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-95" aria-pressed="true" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -93311,11 +93381,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-95-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>40 / 100</span></summary>
+    <summary>Score breakdown <span>39 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>39 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -93392,7 +93462,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">40 · skip</span>
+        <span class="hero-score-pill">39 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -93400,7 +93470,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">15:00 – 16:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
+     <div class="hero-big-grade" aria-label="Score 39 out of 100">39</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -93448,7 +93518,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -93709,7 +93779,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">40 / 100</span>
+    <span class="c2-card-score">39 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (afternoon) is too small and soft.</p>
@@ -93724,12 +93794,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:45%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:23%;background:#E9A27F"></span>
+     <span style="width:43%;background:#2B1A14"></span><span style="width:33%;background:#F47A55"></span><span style="width:24%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low falling</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -93737,7 +93807,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 15:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 15:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -93756,30 +93826,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-96" aria-pressed="true" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-96" aria-pressed="true" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-97" aria-pressed="false" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -93818,11 +93888,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-96-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>40 / 100</span></summary>
+    <summary>Score breakdown <span>39 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>39 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -93899,7 +93969,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">40 · skip</span>
+        <span class="hero-score-pill">39 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -93907,7 +93977,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">16:00 – 17:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
+     <div class="hero-big-grade" aria-label="Score 39 out of 100">39</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -93955,7 +94025,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -94216,7 +94286,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">40 / 100</span>
+    <span class="c2-card-score">39 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (afternoon) is too small and soft.</p>
@@ -94231,12 +94301,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:45%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:23%;background:#E9A27F"></span>
+     <span style="width:43%;background:#2B1A14"></span><span style="width:33%;background:#F47A55"></span><span style="width:24%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+9</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -94244,7 +94314,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 16:00 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 16:00 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -94263,30 +94333,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-97" aria-pressed="true" aria-label="Molhe Leste, 16:00 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-97" aria-pressed="true" aria-label="Molhe Leste, 16:00 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -94325,11 +94395,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-97-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>40 / 100</span></summary>
+    <summary>Score breakdown <span>39 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+1.6</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>39 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -94406,7 +94476,7 @@ a { color: inherit; text-underline-offset: 3px; }
 
    <div class="hero-media">
         <img src="images/spots/molhe-leste.jpg" alt="Photo of Molhe Leste surf spot" loading="lazy" width="640" height="440">
-        <span class="hero-score-pill">40 · skip</span>
+        <span class="hero-score-pill">39 · skip</span>
        </div>
    <div class="hero-panel">
     <div class="hero-head-row">
@@ -94414,7 +94484,7 @@ a { color: inherit; text-underline-offset: 3px; }
       <h2 class="hero-spot-name" >Molhe Leste</h2>
       <p class="hero-window" aria-label="Session window">16:30 – 17:30</p>
      </div>
-     <div class="hero-big-grade" aria-label="Score 40 out of 100">40</div>
+     <div class="hero-big-grade" aria-label="Score 39 out of 100">39</div>
     </div>
 
     <div class="hero-divider" aria-hidden="true"></div>
@@ -94462,7 +94532,7 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
      <div class="memory-perf-strip">
      <div class="memory-perf-col">
-      <strong class="memory-perf-num">8 of 13</strong>
+      <strong class="memory-perf-num">8 of 14</strong>
       <span class="memory-perf-label">sessions rated 4–5★</span>
      </div>
      <div class="memory-perf-col">
@@ -94723,7 +94793,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <details class="why-accordion" aria-label="Why this call">
    <summary class="why-accordion-head">
     <span class="why-accordion-title">Why this call</span>
-    <span class="c2-card-score">40 / 100</span>
+    <span class="c2-card-score">39 / 100</span>
    </summary>
    <div class="why-accordion-body">
     <p class="why-summary">Best to skip today — even Molhe Leste (after work (16:30 start)) is too small and soft.</p>
@@ -94738,12 +94808,12 @@ a { color: inherit; text-underline-offset: 3px; }
      </div>
     </div>
     <div class="why-stack-bar" aria-hidden="true">
-     <span style="width:48%;background:#2B1A14"></span><span style="width:30%;background:#F47A55"></span><span style="width:22%;background:#E9A27F"></span>
+     <span style="width:45%;background:#2B1A14"></span><span style="width:32%;background:#F47A55"></span><span style="width:23%;background:#E9A27F"></span>
     </div>
     <ul class="why-factors">
-     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+11</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
+     <li class="why-factor-row"><span class="why-dot" style="background:#2B1A14" aria-hidden="true"></span><span class="why-factor-text"><strong>Swell</strong> · clean direction, 12 s</span><span class="why-factor-pts">+10</span></li><li class="why-factor-row"><span class="why-dot" style="background:#F47A55" aria-hidden="true"></span><span class="why-factor-text"><strong>Tide</strong> · low rising</span><span class="why-factor-pts">+7</span></li><li class="why-factor-row"><span class="why-dot" style="background:#E9A27F" aria-hidden="true"></span><span class="why-factor-text"><strong>Wind</strong> · cross-shore, ESE 17 km/h</span><span class="why-factor-pts">+5</span></li>
     </ul>
-    <p class="why-history-line">Your history · 3.9★ avg across 18 similar days at Molhe Leste · ~6 waves</p>
+    <p class="why-history-line">Your history · 3.7★ avg across 19 similar days at Molhe Leste · ~6 waves</p>
     <p class="why-backup">Backup: Cantinho da Baia (89) if Molhe Leste gets crowded.</p>
    </div>
   </details>
@@ -94751,7 +94821,7 @@ a { color: inherit; text-underline-offset: 3px; }
     <section class="c2-card timeline-section" aria-label="Through the day">
    <div class="c2-card-head">
     <h2>Through the day</h2>
-    <button type="button" class="timeline-reset-btn" data-window-select="win-1-92" aria-label="Reset to best window">Viewing 16:30 · Reset</button>
+    <button type="button" class="timeline-reset-btn" data-window-select="win-1-91" aria-label="Reset to best window">Viewing 16:30 · Reset</button>
    </div>
    <div class="timeline-bars" style="--bars:9">
     <button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-88" aria-pressed="false" aria-label="Molhe Leste, 08:00 to 09:30, score 34 (poor)">
@@ -94770,30 +94840,30 @@ a { color: inherit; text-underline-offset: 3px; }
        <span class="bar-score">44</span>
        <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">11</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 45 (below average)">
-       <span class="bar-score">45</span>
-       <span class="bar-track"><span class="bar-fill" style="height:45%;background:rgb(214, 126, 81)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-92" aria-pressed="false" aria-label="Molhe Leste, 12:00 to 13:30, score 44 (below average)">
+       <span class="bar-score">44</span>
+       <span class="bar-track"><span class="bar-fill" style="height:44%;background:rgb(213, 124, 81)"></span></span>
        <span class="bar-hour">12</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-94" aria-pressed="false" aria-label="Molhe Leste, 13:00 to 14:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">13</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-95" aria-pressed="false" aria-label="Molhe Leste, 14:00 to 15:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">14</span>
-      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn " data-window-select="win-1-96" aria-pressed="false" aria-label="Molhe Leste, 15:00 to 16:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">15</span>
-      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-98" aria-pressed="true" aria-label="Molhe Leste, 16:30 to 17:30, score 40 (below average)">
-       <span class="bar-score">40</span>
-       <span class="bar-track"><span class="bar-fill" style="height:40%;background:rgb(209, 115, 79)"></span></span>
+      </button><button type="button" class="window-button timeline-bar-btn is-window" data-window-select="win-1-98" aria-pressed="true" aria-label="Molhe Leste, 16:30 to 17:30, score 39 (poor)">
+       <span class="bar-score">39</span>
+       <span class="bar-track"><span class="bar-fill" style="height:39%;background:rgb(207, 113, 79)"></span></span>
        <span class="bar-hour">16</span>
       </button>
    </div>
    <div class="timeline-foot">
-    <span class="timeline-summary">Peak window around 12:00</span>
+    <span class="timeline-summary">Peak window around 11:00</span>
     <span class="timeline-legend" aria-label="Score color scale: poor terracotta, moderate amber, excellent green">
      <span class="legend-item"><i class="legend-dot" style="background:#C65D4B" aria-hidden="true"></i>Poor</span>
      <span class="legend-item"><i class="legend-dot" style="background:#DDB84F" aria-hidden="true"></i>Moderate</span>
@@ -94832,11 +94902,11 @@ a { color: inherit; text-underline-offset: 3px; }
   </section></template><template id="win-1-98-bottom"><div class="below-fold">
     <div class="c2-accordion-card">
    <details class="c2-details">
-    <summary>Score breakdown <span>40 / 100</span></summary>
+    <summary>Score breakdown <span>39 / 100</span></summary>
     <div class="c2-details-body">
      <dl class="score-ledger">
-      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>+1.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
-      <div class="ledger-total"><dt>Conditions index</dt><dd>40 / 100</dd></div>
+      <div><dt>Wind &amp; surface</dt><dd>+5.0</dd></div><div><dt>Wave size &amp; power</dt><dd>-16.0</dd></div><div><dt>Tide &amp; swell angle</dt><dd>+7.0</dd></div><div><dt>Wave count &amp; consistency</dt><dd>0.0</dd></div><div><dt>Provider consensus</dt><dd>+7.0</dd></div><div><dt>Personal surf log</dt><dd>0.0</dd></div><div><dt>Spot &amp; timing tie-break</dt><dd>+3.1</dd></div>
+      <div class="ledger-total"><dt>Conditions index</dt><dd>39 / 100</dd></div>
      </dl>
     </div>
    </details>
@@ -95086,40 +95156,68 @@ a { color: inherit; text-underline-offset: 3px; }
   }
 
   function buildCheckinHref(payload) {
+    const isSkipped = payload.outcome === 'skipped' || payload.spotId === 'skipped';
+    if (isSkipped) {
+      const titleParts = [`skipped:${payload.date}`];
+      if (payload.spotId && payload.spotId !== 'skipped') titleParts.push(`spot:${payload.spotId}`);
+      if (payload.forecastGrade) titleParts.push(`call:${payload.forecastGrade}`);
+      if (payload.skipReasons?.length) titleParts.push(`reasons:${payload.skipReasons.join(', ')}`);
+      const body = [
+        `date: ${payload.date}`,
+        'outcome: skipped',
+        payload.recommendedSpotId ? `recommended_spot: ${payload.recommendedSpotId}` : null,
+        payload.spotId && payload.spotId !== 'skipped' ? `checked_spot: ${payload.spotId}` : null,
+        payload.forecastGrade ? `forecast_grade: ${payload.forecastGrade}` : null,
+        payload.skipReasons?.length ? `skip_reasons: ${payload.skipReasons.join(', ')}` : null,
+      ].filter(Boolean).join('\n');
+      return `https://github.com/OiErU/peniche-surf-plan/issues/new?title=${encodeURIComponent(titleParts.join(' | '))}&body=${encodeURIComponent(body)}`;
+    }
     const titleParts = [`surfed:${payload.date}`];
     if (payload.spotId) titleParts.push(`spot:${payload.spotId}`);
-    if (payload.spotId !== 'skipped') {
-      if (payload.stars) titleParts.push(`stars:${payload.stars}`);
-      if (payload.waves) titleParts.push(`waves:${payload.waves}`);
-    }
-    const override = Boolean(payload.spotId && payload.recommendedSpotId && payload.spotId !== payload.recommendedSpotId && payload.spotId !== 'skipped');
+    if (payload.stars) titleParts.push(`stars:${payload.stars}`);
+    if (payload.waves) titleParts.push(`waves:${payload.waves}`);
+    const override = Boolean(payload.spotId && payload.recommendedSpotId && payload.spotId !== payload.recommendedSpotId);
     const body = [
       `date: ${payload.date}`,
+      'outcome: surfed',
       payload.recommendedSpotId ? `recommended_spot: ${payload.recommendedSpotId}` : null,
       payload.spotId ? `actual_spot: ${payload.spotId}` : null,
       `override: ${override}`,
-      payload.spotId !== 'skipped' && payload.stars ? `stars: ${payload.stars}` : null,
-      payload.spotId !== 'skipped' && payload.waves ? `waves: ${payload.waves}` : null,
+      payload.stars ? `stars: ${payload.stars}` : null,
+      payload.waves ? `waves: ${payload.waves}` : null,
       payload.tags?.length ? `tags: ${payload.tags.join(', ')}` : null,
     ].filter(Boolean).join('\n');
     return `https://github.com/OiErU/peniche-surf-plan/issues/new?title=${encodeURIComponent(titleParts.join(' | '))}&body=${encodeURIComponent(body)}`;
   }
 
   function collectCheckin(panel) {
+    const mode = panel.dataset.checkinModeState === 'skipped' ? 'skipped' : 'surfed';
+    const dayBtn = panel.querySelector('[data-checkin-day][aria-pressed="true"]');
+    const isYesterday = dayBtn?.dataset.checkinDay === 'yesterday';
+    const date = isYesterday
+      ? (panel.dataset.checkinYesterday || panel.dataset.checkinDate || '')
+      : (panel.dataset.checkinToday || panel.dataset.checkinDate || days[0]?.dataset.day || '');
     const spotBtn = panel.querySelector('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]');
     const starBtn = panel.querySelector('[data-checkin-stars][aria-pressed="true"]');
     const waveBtn = panel.querySelector('[data-checkin-waves][aria-pressed="true"]');
+    const gradeBtn = panel.querySelector('[data-checkin-grade][aria-pressed="true"]');
     const tags = [...panel.querySelectorAll('[data-checkin-tag][aria-pressed="true"]')].map((b) => b.dataset.checkinTag).filter(Boolean);
+    const skipReasons = [...panel.querySelectorAll('[data-checkin-reason][aria-pressed="true"]')].map((b) => b.dataset.checkinReason).filter(Boolean);
     const spotId = spotBtn?.dataset.checkinSpot || panel.dataset.recommendedSpot || '';
     const spotName = spotBtn?.dataset.spotLabel || panel.dataset.recommendedName || spotId;
     return {
-      date: panel.dataset.checkinDate || days[0]?.dataset.day || '',
+      date,
+      isYesterday,
+      outcome: mode,
       recommendedSpotId: panel.dataset.recommendedSpot || '',
       spotId,
       spotName,
       stars: Number(starBtn?.dataset.checkinStars || 4),
       waves: waveBtn?.dataset.checkinWaves || '10-15',
       tags,
+      forecastGrade: gradeBtn?.dataset.checkinGrade || 'overrated',
+      gradeLabel: gradeBtn?.dataset.gradeLabel || 'too optimistic',
+      skipReasons,
     };
   }
 
@@ -95142,16 +95240,29 @@ a { color: inherit; text-underline-offset: 3px; }
 
   function syncCheckinSentence(panel) {
     const payload = collectCheckin(panel);
-    const spotSlot = panel.querySelector('[data-checkin-slot="spot"]');
+    const isSkipped = payload.outcome === 'skipped';
+    panel.querySelectorAll('[data-checkin-sentence]').forEach((el) => {
+      el.hidden = el.dataset.checkinSentence !== payload.outcome;
+    });
+    const eyebrow = panel.querySelector('[data-checkin-eyebrow]');
+    if (eyebrow) {
+      eyebrow.textContent = `${payload.isYesterday ? "Yesterday's" : "Today's"} log · tap any word to change it`;
+    }
+    panel.querySelectorAll('[data-checkin-slot="spot"]').forEach((el) => {
+      if (payload.spotName) el.textContent = payload.spotName;
+    });
     const ratingSlot = panel.querySelector('[data-checkin-slot="rating"]');
     const wavesSlot = panel.querySelector('[data-checkin-slot="waves"]');
     const condSlot = panel.querySelector('[data-checkin-slot="conditions"]');
+    const gradeSlot = panel.querySelector('[data-checkin-slot="grade"]');
+    const reasonSlot = panel.querySelector('[data-checkin-slot="reasons"]');
     const starBtn = panel.querySelector('[data-checkin-stars][aria-pressed="true"]');
     const waveBtn = panel.querySelector('[data-checkin-waves][aria-pressed="true"]');
-    if (spotSlot && payload.spotName) spotSlot.textContent = payload.spotName;
     if (ratingSlot && starBtn?.dataset.ratingLabel) ratingSlot.textContent = starBtn.dataset.ratingLabel;
     if (wavesSlot && waveBtn?.dataset.wavesLabel) wavesSlot.textContent = waveBtn.dataset.wavesLabel;
     if (condSlot) condSlot.textContent = formatConditionPhrase(payload.tags);
+    if (gradeSlot) gradeSlot.textContent = payload.gradeLabel;
+    if (reasonSlot) reasonSlot.textContent = formatConditionPhrase(payload.skipReasons);
 
     const tagBtns = [...panel.querySelectorAll('[data-checkin-tag]')];
     const pickedCount = tagBtns.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
@@ -95162,8 +95273,22 @@ a { color: inherit; text-underline-offset: 3px; }
       b.classList.toggle('is-dimmed', pickedCount >= 3 && !pressed);
     });
 
+    const reasonBtns = [...panel.querySelectorAll('[data-checkin-reason]')];
+    const reasonCount = reasonBtns.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
+    const reasonCountEl = panel.querySelector('[data-checkin-reason-count]');
+    if (reasonCountEl) reasonCountEl.textContent = `${reasonCount} of 3 picked`;
+    reasonBtns.forEach((b) => {
+      const pressed = b.getAttribute('aria-pressed') === 'true';
+      b.classList.toggle('is-dimmed', reasonCount >= 3 && !pressed);
+    });
+
     const link = panel.querySelector('[data-checkin-sync]');
-    if (link) link.href = buildCheckinHref(payload);
+    if (link) {
+      link.href = buildCheckinHref(payload);
+      link.textContent = payload.isYesterday
+        ? (isSkipped ? "Save yesterday's skip" : "Save yesterday's session")
+        : (isSkipped ? 'Save skip & pause Mac runs' : 'Save & pause Mac runs');
+    }
   }
 
   function refreshCheckinLink(panel) {
@@ -95554,6 +95679,28 @@ a { color: inherit; text-underline-offset: 3px; }
       return;
     }
 
+    const modeBtn = event.target.closest('[data-checkin-mode]');
+    if (modeBtn) {
+      const panel = modeBtn.closest('[data-checkin-panel]');
+      if (panel) {
+        panel.dataset.checkinModeState = modeBtn.dataset.checkinMode;
+        panel.querySelectorAll('[data-checkin-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b === modeBtn)));
+        setCheckinPicker(panel, null);
+        syncCheckinSentence(panel);
+      }
+      return;
+    }
+
+    const dayModeBtn = event.target.closest('[data-checkin-day]');
+    if (dayModeBtn) {
+      const panel = dayModeBtn.closest('[data-checkin-panel]');
+      if (panel) {
+        panel.querySelectorAll('[data-checkin-day]').forEach((b) => b.setAttribute('aria-pressed', String(b === dayModeBtn)));
+        syncCheckinSentence(panel);
+      }
+      return;
+    }
+
     const spotPill = event.target.closest('[data-checkin-picker="spot"] [data-checkin-spot]');
     if (spotPill) {
       const panel = spotPill.closest('[data-checkin-panel]');
@@ -95562,7 +95709,34 @@ a { color: inherit; text-underline-offset: 3px; }
           b.setAttribute('aria-pressed', String(b === spotPill));
         });
         syncCheckinSentence(panel);
-        setCheckinPicker(panel, 'rating');
+        setCheckinPicker(panel, panel.dataset.checkinModeState === 'skipped' ? 'grade' : 'rating');
+      }
+      return;
+    }
+
+    const gradePill = event.target.closest('[data-checkin-grade]');
+    if (gradePill) {
+      const panel = gradePill.closest('[data-checkin-panel]');
+      if (panel) {
+        panel.querySelectorAll('[data-checkin-grade]').forEach((b) => b.setAttribute('aria-pressed', String(b === gradePill)));
+        syncCheckinSentence(panel);
+        setCheckinPicker(panel, 'reasons');
+      }
+      return;
+    }
+
+    const reasonPill = event.target.closest('[data-checkin-reason]');
+    if (reasonPill) {
+      const panel = reasonPill.closest('[data-checkin-panel]');
+      if (panel) {
+        const isPressed = reasonPill.getAttribute('aria-pressed') === 'true';
+        const selected = [...panel.querySelectorAll('[data-checkin-reason][aria-pressed="true"]')];
+        if (isPressed) {
+          if (selected.length > 1) reasonPill.setAttribute('aria-pressed', 'false');
+        } else if (selected.length < 3) {
+          reasonPill.setAttribute('aria-pressed', 'true');
+        }
+        syncCheckinSentence(panel);
       }
       return;
     }
