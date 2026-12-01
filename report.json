@@ -385,13 +385,14 @@
             "expectedM": 1.1,
             "upperM": 1.4,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -401,6 +402,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -475,7 +477,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.57,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -488,7 +490,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.28,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -501,7 +503,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.52,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -570,7 +572,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.4,
               "model_prediction_m": 1.17,
               "provider_anchor_m": 1.05,
@@ -617,13 +623,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -1152,13 +1159,14 @@
             "expectedM": 1.5,
             "upperM": 1.7,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -1168,6 +1176,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -1242,7 +1251,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.73,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -1255,7 +1264,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.92,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -1268,7 +1277,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.85,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -1337,7 +1346,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.81,
               "model_prediction_m": 1.56,
               "provider_anchor_m": 1.35,
@@ -1384,13 +1397,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -1919,13 +1933,14 @@
             "expectedM": 1.6,
             "upperM": 1.9,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -1935,6 +1950,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -2021,7 +2037,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.78,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2034,7 +2050,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 2.06,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2047,7 +2063,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.93,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2116,7 +2132,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.9,
               "model_prediction_m": 1.63,
               "provider_anchor_m": 1.5,
@@ -2163,13 +2183,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -2615,13 +2636,14 @@
             "expectedM": 1.2,
             "upperM": 1.4,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -2631,6 +2653,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -2705,7 +2728,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.34,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2718,7 +2741,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.19,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2731,7 +2754,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.42,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -2800,7 +2823,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.26,
               "model_prediction_m": 1.13,
               "provider_anchor_m": 1.35,
@@ -2856,13 +2883,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -3348,13 +3376,14 @@
             "expectedM": 1.3,
             "upperM": 1.6,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -3364,6 +3393,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -3438,7 +3468,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.64,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -3451,7 +3481,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.37,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -3464,7 +3494,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.67,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -3533,7 +3563,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.5,
               "model_prediction_m": 1.33,
               "provider_anchor_m": 1.35,
@@ -3580,13 +3614,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -4074,13 +4109,14 @@
             "expectedM": 1.4,
             "upperM": 1.7,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -4090,6 +4126,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -4164,7 +4201,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.68,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4177,7 +4214,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.49,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4190,7 +4227,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.77,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4259,7 +4296,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.57,
               "model_prediction_m": 1.4,
               "provider_anchor_m": 1.5,
@@ -4315,13 +4356,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -4767,13 +4809,14 @@
             "expectedM": 1.2,
             "upperM": 1.4,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -4783,6 +4826,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -4857,7 +4901,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.3,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4870,7 +4914,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.09,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4883,7 +4927,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.34,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -4952,7 +4996,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.19,
               "model_prediction_m": 1.07,
               "provider_anchor_m": 1.35,
@@ -4999,13 +5047,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -5475,13 +5524,14 @@
             "expectedM": 1.5,
             "upperM": 1.7,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -5491,6 +5541,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -5565,7 +5616,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.83,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -5578,7 +5629,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 2.04,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -5591,7 +5642,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.96,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -5660,7 +5711,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.92,
               "model_prediction_m": 1.56,
               "provider_anchor_m": 1.35,
@@ -5707,13 +5762,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -6102,13 +6158,14 @@
             "expectedM": 1.2,
             "upperM": 1.5,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -6118,6 +6175,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -6204,7 +6262,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.73,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -6217,7 +6275,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.66,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -6230,7 +6288,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.85,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -6299,7 +6357,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.68,
               "model_prediction_m": 1.22,
               "provider_anchor_m": 1.15,
@@ -6346,13 +6408,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -6824,13 +6887,14 @@
             "expectedM": 1.6,
             "upperM": 1.8,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -6840,6 +6904,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -6926,7 +6991,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.88,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -6939,7 +7004,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 2.17,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -6952,7 +7017,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 2.04,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -7021,7 +7086,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 2,
               "model_prediction_m": 1.63,
               "provider_anchor_m": 1.35,
@@ -7068,13 +7137,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -7463,13 +7533,14 @@
             "expectedM": 1.1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -7479,6 +7550,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -7553,7 +7625,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.66,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -7566,7 +7638,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.53,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -7579,7 +7651,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.77,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -7648,7 +7720,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.59,
               "model_prediction_m": 1.15,
               "provider_anchor_m": 0.85,
@@ -7704,13 +7780,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -8127,13 +8204,14 @@
             "expectedM": 1.5,
             "upperM": 1.8,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -8143,6 +8221,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -8217,7 +8296,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.78,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -8230,7 +8309,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.98,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -8243,7 +8322,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.9,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -8312,7 +8391,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.86,
               "model_prediction_m": 1.46,
               "provider_anchor_m": 1.5,
@@ -8359,13 +8442,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -8835,13 +8919,14 @@
             "expectedM": 1.2,
             "upperM": 1.5,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -8851,6 +8936,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -8925,7 +9011,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.6,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -8938,7 +9024,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.37,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -8951,7 +9037,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.59,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -9020,7 +9106,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.46,
               "model_prediction_m": 1.21,
               "provider_anchor_m": 1.15,
@@ -9076,13 +9166,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -9529,13 +9620,14 @@
             "expectedM": 0.7,
             "upperM": 1,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -9545,6 +9637,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -9619,7 +9712,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.38,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -9632,7 +9725,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.11,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -9645,7 +9738,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.26,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -9714,7 +9807,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.2,
               "model_prediction_m": 0.74,
               "provider_anchor_m": 0.75,
@@ -9770,13 +9867,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -10193,13 +10291,14 @@
             "expectedM": 1.5,
             "upperM": 1.9,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -10209,6 +10308,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -10295,7 +10395,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.83,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -10308,7 +10408,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 2.11,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -10321,7 +10421,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.98,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -10390,7 +10490,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.94,
               "model_prediction_m": 1.52,
               "provider_anchor_m": 1.6,
@@ -10437,13 +10541,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -10940,13 +11045,14 @@
             "expectedM": 1.6,
             "upperM": 1.9,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -10956,6 +11062,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -11030,7 +11137,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.81,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11043,7 +11150,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.46,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11056,7 +11163,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.65,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11125,7 +11232,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.58,
               "model_prediction_m": 1.7,
               "provider_anchor_m": 1.5,
@@ -11181,13 +11292,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -11634,13 +11746,14 @@
             "expectedM": 0.6,
             "upperM": 0.9,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -11650,6 +11763,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -11724,7 +11838,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.37,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11737,7 +11851,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.08,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11750,7 +11864,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.23,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -11819,7 +11933,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.18,
               "model_prediction_m": 0.72,
               "provider_anchor_m": 0.45,
@@ -11866,13 +11984,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -12371,13 +12490,14 @@
             "expectedM": 1.6,
             "upperM": 1.9,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -12387,6 +12507,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -12461,7 +12582,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.79,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -12474,7 +12595,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.42,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -12487,7 +12608,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.61,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 41,
                   "support_window_hours": null
@@ -12556,7 +12677,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.55,
               "model_prediction_m": 1.67,
               "provider_anchor_m": 1.5,
@@ -12603,13 +12728,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -13099,13 +13225,14 @@
             "expectedM": 1.1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -13115,6 +13242,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -13189,7 +13317,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.43,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -13202,7 +13330,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.19,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -13215,7 +13343,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.3,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -13284,7 +13412,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.26,
               "model_prediction_m": 1.05,
               "provider_anchor_m": 1.05,
@@ -13331,13 +13463,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -13864,13 +13997,14 @@
             "expectedM": 1.4,
             "upperM": 1.6,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -13880,6 +14014,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -13966,7 +14101,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.55,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -13979,7 +14114,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.75,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -13992,7 +14127,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.56,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -14061,7 +14196,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.61,
               "model_prediction_m": 1.39,
               "provider_anchor_m": 1.35,
@@ -14117,13 +14256,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -14591,13 +14731,14 @@
             "expectedM": 1.1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -14607,6 +14748,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -14681,7 +14823,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.48,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -14694,7 +14836,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.22,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -14707,7 +14849,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.38,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -14776,7 +14918,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.31,
               "model_prediction_m": 1.09,
               "provider_anchor_m": 1.05,
@@ -14832,13 +14978,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -15326,13 +15473,14 @@
             "expectedM": 1.2,
             "upperM": 1.4,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -15342,6 +15490,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -15416,7 +15565,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.45,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -15429,7 +15578,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.24,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -15442,7 +15591,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.42,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -15511,7 +15660,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.32,
               "model_prediction_m": 1.18,
               "provider_anchor_m": 1.35,
@@ -15558,13 +15711,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -16034,13 +16188,14 @@
             "expectedM": 1.3,
             "upperM": 1.6,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -16050,6 +16205,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -16136,7 +16292,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.66,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16149,7 +16305,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.87,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16162,7 +16318,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.67,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16231,7 +16387,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.72,
               "model_prediction_m": 1.4,
               "provider_anchor_m": 1.15,
@@ -16287,13 +16447,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -16788,13 +16949,14 @@
             "expectedM": 1.5,
             "upperM": 1.8,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -16804,6 +16966,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -16878,7 +17041,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.66,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16891,7 +17054,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.35,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16904,7 +17067,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.4,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -16973,7 +17136,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.42,
               "model_prediction_m": 1.53,
               "provider_anchor_m": 1.35,
@@ -17020,13 +17187,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -17470,13 +17638,14 @@
             "expectedM": 1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -17486,6 +17655,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -17560,7 +17730,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.14,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -17573,7 +17743,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 0.98,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -17586,7 +17756,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.14,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -17655,7 +17825,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.05,
               "model_prediction_m": 0.95,
               "provider_anchor_m": 1.15,
@@ -17702,13 +17876,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -18178,13 +18353,14 @@
             "expectedM": 1.4,
             "upperM": 1.7,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -18194,6 +18370,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -18268,7 +18445,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.72,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -18281,7 +18458,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.95,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -18294,7 +18471,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.76,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -18363,7 +18540,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.79,
               "model_prediction_m": 1.46,
               "provider_anchor_m": 1.35,
@@ -18419,13 +18600,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -18954,13 +19136,14 @@
             "expectedM": 1.4,
             "upperM": 1.6,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -18970,6 +19153,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -19044,7 +19228,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.61,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19057,7 +19241,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.83,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19070,7 +19254,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.65,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19139,7 +19323,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.68,
               "model_prediction_m": 1.44,
               "provider_anchor_m": 1.35,
@@ -19195,13 +19383,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -19689,13 +19878,14 @@
             "expectedM": 1.3,
             "upperM": 1.5,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -19705,6 +19895,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -19779,7 +19970,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.51,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19792,7 +19983,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.27,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19805,7 +19996,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.52,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -19874,7 +20065,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.38,
               "model_prediction_m": 1.22,
               "provider_anchor_m": 1.35,
@@ -19930,13 +20125,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -20325,13 +20521,14 @@
             "expectedM": 1,
             "upperM": 1.2,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -20341,6 +20538,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -20427,7 +20625,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.5,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -20440,7 +20638,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.37,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -20453,7 +20651,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.51,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -20522,7 +20720,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.41,
               "model_prediction_m": 1.02,
               "provider_anchor_m": 0.85,
@@ -20569,13 +20771,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -20962,13 +21165,14 @@
             "expectedM": 1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -20978,6 +21182,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -21052,7 +21257,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.55,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21065,7 +21270,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.42,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21078,7 +21283,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.6,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21147,7 +21352,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.46,
               "model_prediction_m": 1.06,
               "provider_anchor_m": 0.85,
@@ -21203,13 +21412,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -21626,13 +21836,14 @@
             "expectedM": 1.4,
             "upperM": 1.7,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -21642,6 +21853,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -21716,7 +21928,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.67,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21729,7 +21941,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.89,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21742,7 +21954,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.68,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -21811,7 +22023,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.73,
               "model_prediction_m": 1.35,
               "provider_anchor_m": 1.5,
@@ -21867,13 +22083,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -22290,13 +22507,14 @@
             "expectedM": 1.4,
             "upperM": 1.6,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -22306,6 +22524,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -22392,7 +22611,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.61,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -22405,7 +22624,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.81,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -22418,7 +22637,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.59,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -22487,7 +22706,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.66,
               "model_prediction_m": 1.3,
               "provider_anchor_m": 1.5,
@@ -22543,13 +22766,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -22995,13 +23219,14 @@
             "expectedM": 0.6,
             "upperM": 0.8,
             "confidence": {
-              "score": 0.8,
-              "label": "high",
+              "score": 0.56,
+              "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models agree closely on direction and speed.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -23011,6 +23236,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -23085,7 +23311,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.3,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23098,7 +23324,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.03,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23111,7 +23337,7 @@
                   "minutes_from_requested": 20,
                   "height_m": 1.07,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23180,7 +23406,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.1,
               "model_prediction_m": 0.67,
               "provider_anchor_m": 0.45,
@@ -23227,13 +23457,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.8,
-            "label": "high",
+            "score": 0.56,
+            "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -23680,13 +23911,14 @@
             "expectedM": 0.6,
             "upperM": 0.8,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -23696,6 +23928,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -23770,7 +24003,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.34,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23783,7 +24016,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.06,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23796,7 +24029,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.12,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -23865,7 +24098,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.14,
               "model_prediction_m": 0.7,
               "provider_anchor_m": 0.45,
@@ -23921,13 +24158,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -24375,13 +24613,14 @@
             "expectedM": 1.1,
             "upperM": 1.3,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -24391,6 +24630,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -24465,7 +24705,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.18,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -24478,7 +24718,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.01,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -24491,7 +24731,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.22,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -24560,7 +24800,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.09,
               "model_prediction_m": 0.98,
               "provider_anchor_m": 1.35,
@@ -24616,13 +24860,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -25119,13 +25364,14 @@
             "expectedM": 1.5,
             "upperM": 1.8,
             "confidence": {
-              "score": 0.72,
+              "score": 0.5,
               "label": "medium",
               "reasons": [
                 "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
                 "Wave models broadly agree but differ on some components.",
                 "Wind models differ moderately.",
                 "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+                "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
                 "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
               ]
             },
@@ -25135,6 +25381,7 @@
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ],
             "conditions": {
@@ -25209,7 +25456,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.72,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -25222,7 +25469,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.39,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -25235,7 +25482,7 @@
                   "minutes_from_requested": 30,
                   "height_m": 1.44,
                   "out_of_distribution": false,
-                  "stale": false,
+                  "stale": true,
                   "raw_rows": 48,
                   "eligible_rows": 31,
                   "support_window_hours": null
@@ -25304,7 +25551,11 @@
                 }
               },
               "model_errors": [],
-              "stale_models": [],
+              "stale_models": [
+                "dwd_ewam",
+                "ecmwf_wam",
+                "meteofrance_wave"
+              ],
               "weighted_height_m": 1.47,
               "model_prediction_m": 1.59,
               "provider_anchor_m": 1.35,
@@ -25360,13 +25611,14 @@
             }
           },
           "forecastConfidence": {
-            "score": 0.72,
+            "score": 0.5,
             "label": "medium",
             "reasons": [
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
               "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+              "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
               "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
             ]
           },
@@ -25675,10 +25927,10 @@
     "quote": "Clean walls on offer — grab the board and go."
   },
   "conversationalSummary": {
-    "text": "TODAY I’d go after work from Cantinho da Baia—winds look clean and the tide’s rising, so you should get that sheltered, solid wave size. Just make a quick Surfline/MEO Beachcam check before you leave since low tide can run fast and shallow in the bay. If it looks notably messier than expected on the cams, cancel the plan, but otherwise it’s a safe “go” session.",
+    "text": "For TODAY I’d go for Cantinho da Baia after work from about 16:30—everything looks nicely lined up with clean wind and solid, usable wave size, and tide timing should keep it in the sweet spot. Just bear in mind that at low tide it can get fast and a bit shallow in the sheltered bay, so don’t be surprised if you need to work for it. Pedro, check the Surfline cams and MEO Beachcam before you leave and cancel the plan if it looks more blown out or washed out than expected. Green light overall.",
     "provider": "openai",
     "model": "gpt-5.4-nano",
-    "cacheHit": true
+    "cacheHit": false
   },
   "best": {
     "spot": "Cantinho da Baia",
@@ -26048,13 +26300,14 @@
       "expectedM": 1.1,
       "upperM": 1.4,
       "confidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -26064,6 +26317,7 @@
         "Wave models broadly agree but differ on some components.",
         "Wind models differ moderately.",
         "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+        "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
         "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
       ],
       "conditions": {
@@ -26138,7 +26392,7 @@
             "minutes_from_requested": 30,
             "height_m": 1.57,
             "out_of_distribution": false,
-            "stale": false,
+            "stale": true,
             "raw_rows": 48,
             "eligible_rows": 41,
             "support_window_hours": null
@@ -26151,7 +26405,7 @@
             "minutes_from_requested": 30,
             "height_m": 1.28,
             "out_of_distribution": false,
-            "stale": false,
+            "stale": true,
             "raw_rows": 48,
             "eligible_rows": 41,
             "support_window_hours": null
@@ -26164,7 +26418,7 @@
             "minutes_from_requested": 30,
             "height_m": 1.52,
             "out_of_distribution": false,
-            "stale": false,
+            "stale": true,
             "raw_rows": 48,
             "eligible_rows": 41,
             "support_window_hours": null
@@ -26233,7 +26487,11 @@
           }
         },
         "model_errors": [],
-        "stale_models": [],
+        "stale_models": [
+          "dwd_ewam",
+          "ecmwf_wam",
+          "meteofrance_wave"
+        ],
         "weighted_height_m": 1.4,
         "model_prediction_m": 1.17,
         "provider_anchor_m": 1.05,
@@ -26280,13 +26538,14 @@
       }
     },
     "forecastConfidence": {
-      "score": 0.72,
+      "score": 0.5,
       "label": "medium",
       "reasons": [
         "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
         "Wave models broadly agree but differ on some components.",
         "Wind models differ moderately.",
         "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+        "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
         "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
       ]
     },
@@ -26816,13 +27075,14 @@
         "expectedM": 1.5,
         "upperM": 1.7,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -26832,6 +27092,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -26906,7 +27167,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.73,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -26919,7 +27180,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.92,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -26932,7 +27193,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.85,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -27001,7 +27262,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.81,
           "model_prediction_m": 1.56,
           "provider_anchor_m": 1.35,
@@ -27048,13 +27313,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -27500,13 +27766,14 @@
         "expectedM": 1.2,
         "upperM": 1.4,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -27516,6 +27783,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -27590,7 +27858,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.34,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -27603,7 +27871,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.19,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -27616,7 +27884,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.42,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -27685,7 +27953,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.26,
           "model_prediction_m": 1.13,
           "provider_anchor_m": 1.35,
@@ -27741,13 +28013,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -28233,13 +28506,14 @@
         "expectedM": 1.3,
         "upperM": 1.6,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -28249,6 +28523,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -28323,7 +28598,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.64,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -28336,7 +28611,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.37,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -28349,7 +28624,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.67,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -28418,7 +28693,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.5,
           "model_prediction_m": 1.33,
           "provider_anchor_m": 1.35,
@@ -28465,13 +28744,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -28943,13 +29223,14 @@
         "expectedM": 1.1,
         "upperM": 1.4,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -28959,6 +29240,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -29033,7 +29315,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.57,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29046,7 +29328,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.28,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29059,7 +29341,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.52,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29128,7 +29410,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.4,
           "model_prediction_m": 1.17,
           "provider_anchor_m": 1.05,
@@ -29175,13 +29461,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -29710,13 +29997,14 @@
         "expectedM": 1.5,
         "upperM": 1.7,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -29726,6 +30014,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -29800,7 +30089,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.73,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29813,7 +30102,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.92,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29826,7 +30115,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.85,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -29895,7 +30184,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.81,
           "model_prediction_m": 1.56,
           "provider_anchor_m": 1.35,
@@ -29942,13 +30235,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -30394,13 +30688,14 @@
         "expectedM": 1.2,
         "upperM": 1.4,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -30410,6 +30705,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -30484,7 +30780,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.34,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -30497,7 +30793,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.19,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -30510,7 +30806,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.42,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -30579,7 +30875,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.26,
           "model_prediction_m": 1.13,
           "provider_anchor_m": 1.35,
@@ -30635,13 +30935,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -31127,13 +31428,14 @@
         "expectedM": 1.3,
         "upperM": 1.6,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -31143,6 +31445,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -31217,7 +31520,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.64,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -31230,7 +31533,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.37,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -31243,7 +31546,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.67,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -31312,7 +31615,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.5,
           "model_prediction_m": 1.33,
           "provider_anchor_m": 1.35,
@@ -31359,13 +31666,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -31837,13 +32145,14 @@
         "expectedM": 1.5,
         "upperM": 1.7,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -31853,6 +32162,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -31927,7 +32237,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.83,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -31940,7 +32250,7 @@
               "minutes_from_requested": 30,
               "height_m": 2.04,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -31953,7 +32263,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.96,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -32022,7 +32332,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.92,
           "model_prediction_m": 1.56,
           "provider_anchor_m": 1.35,
@@ -32069,13 +32383,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -32464,13 +32779,14 @@
         "expectedM": 1.2,
         "upperM": 1.5,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -32480,6 +32796,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -32566,7 +32883,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.73,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -32579,7 +32896,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.66,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -32592,7 +32909,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.85,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -32661,7 +32978,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.68,
           "model_prediction_m": 1.22,
           "provider_anchor_m": 1.15,
@@ -32708,13 +33029,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -33131,13 +33453,14 @@
         "expectedM": 1.5,
         "upperM": 1.8,
         "confidence": {
-          "score": 0.8,
-          "label": "high",
+          "score": 0.56,
+          "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models agree closely on direction and speed.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -33147,6 +33470,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models agree closely on direction and speed.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -33221,7 +33545,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.78,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -33234,7 +33558,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.98,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -33247,7 +33571,7 @@
               "minutes_from_requested": 30,
               "height_m": 1.9,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -33316,7 +33640,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.86,
           "model_prediction_m": 1.46,
           "provider_anchor_m": 1.5,
@@ -33363,13 +33691,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.8,
-        "label": "high",
+        "score": 0.56,
+        "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models agree closely on direction and speed.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -33815,13 +34144,14 @@
         "expectedM": 0.7,
         "upperM": 1,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -33831,6 +34161,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -33905,7 +34236,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.38,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -33918,7 +34249,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.11,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -33931,7 +34262,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.26,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -34000,7 +34331,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.2,
           "model_prediction_m": 0.74,
           "provider_anchor_m": 0.75,
@@ -34056,13 +34391,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
@@ -34559,13 +34895,14 @@
         "expectedM": 1.6,
         "upperM": 1.9,
         "confidence": {
-          "score": 0.72,
+          "score": 0.5,
           "label": "medium",
           "reasons": [
             "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
             "Wave models broadly agree but differ on some components.",
             "Wind models differ moderately.",
             "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+            "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
             "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
           ]
         },
@@ -34575,6 +34912,7 @@
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ],
         "conditions": {
@@ -34649,7 +34987,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.81,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -34662,7 +35000,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.46,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -34675,7 +35013,7 @@
               "minutes_from_requested": 20,
               "height_m": 1.65,
               "out_of_distribution": false,
-              "stale": false,
+              "stale": true,
               "raw_rows": 48,
               "eligible_rows": 41,
               "support_window_hours": null
@@ -34744,7 +35082,11 @@
             }
           },
           "model_errors": [],
-          "stale_models": [],
+          "stale_models": [
+            "dwd_ewam",
+            "ecmwf_wam",
+            "meteofrance_wave"
+          ],
           "weighted_height_m": 1.58,
           "model_prediction_m": 1.7,
           "provider_anchor_m": 1.5,
@@ -34800,13 +35142,14 @@
         }
       },
       "forecastConfidence": {
-        "score": 0.72,
+        "score": 0.5,
         "label": "medium",
         "reasons": [
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
           "Provider breaking-surf range (Surfline breaking-surf range) is available as a scale check.",
+          "Stale wave data for dwd_ewam, ecmwf_wam, meteofrance_wave; marked and retained from the last successful retrieval.",
           "Family-deduplicated source contributions: Copernicus IBI-Waves 21.7%, Météo-France MFWAM 9.3%, DWD EWAM 36.8%, ECMWF WAM 32.2%."
         ]
       },
