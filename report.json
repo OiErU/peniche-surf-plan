@@ -21,8 +21,8 @@
           "spot": "Cantinho da Baia",
           "spotId": "cantinho",
           "windowEnd": "17:30",
-          "qualityScore": 81,
-          "conditionsScore": 49,
+          "qualityScore": 82,
+          "conditionsScore": 51,
           "preferenceScore": 4.2,
           "scoreBreakdown": [
             {
@@ -35,7 +35,7 @@
             },
             {
               "label": "Tide & swell angle",
-              "points": -3
+              "points": -1
             },
             {
               "label": "Wave count & consistency",
@@ -55,9 +55,9 @@
             }
           ],
           "consensus": {
-            "adjustment": -1.2,
+            "adjustment": -1.3,
             "usable": true,
-            "difference": -25,
+            "difference": -26,
             "agreement": "mixed",
             "explanation": "4Shor is slightly lower than our physical score.",
             "relevance": 0.5,
@@ -96,7 +96,7 @@
           "window": "After work (16:30 start)",
           "windowRaw": "After work",
           "windowTime": "16:30",
-          "score": 53.2,
+          "score": 55.2,
           "sessionLabel": "Safe fun",
           "sessionLabelRaw": "safe fun",
           "confidenceLabel": "High confidence",
@@ -380,9 +380,9 @@
           "typicalSurfM": 1.05,
           "surfHeightSource": "Surfline",
           "faceSize": {
-            "display": "1.0–1.4 m faces",
-            "lowerM": 1,
-            "expectedM": 1.2,
+            "display": "0.9–1.4 m faces",
+            "lowerM": 0.9,
+            "expectedM": 1.1,
             "upperM": 1.4,
             "confidence": {
               "score": 0.72,
@@ -396,7 +396,7 @@
               ]
             },
             "explanation": [
-              "1.2 m faces expected (1.0–1.4 m range).",
+              "1.1 m faces expected (0.9–1.4 m range).",
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
@@ -460,7 +460,7 @@
                   "provider": "copernicus",
                   "sample_time": "2026-12-01T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.38,
+                  "height_m": 1.24,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 54,
@@ -473,7 +473,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.7,
+                  "height_m": 1.57,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -486,7 +486,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.4,
+                  "height_m": 1.28,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -499,7 +499,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.69,
+                  "height_m": 1.52,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -571,8 +571,8 @@
               },
               "model_errors": [],
               "stale_models": [],
-              "weighted_height_m": 1.53,
-              "model_prediction_m": 1.28,
+              "weighted_height_m": 1.4,
+              "model_prediction_m": 1.17,
               "provider_anchor_m": 1.05,
               "blend_weight": 0.72,
               "condition_class": "medium",
@@ -583,7 +583,7 @@
                 "periodComponent": 0.19049997892230747,
                 "agreementFactor": 0.41,
                 "label": "medium",
-                "widthM": 0.49768378205062785
+                "widthM": 0.46537807503500134
               },
               "component_clusters": [
                 {
@@ -719,11 +719,10 @@
             "suit": "4/3",
             "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
           },
-          "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean progression walls when N/NNW winds are chopping up exposed beaches. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide — Cantinho works best from mid tide up.",
+          "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean walling rights when N/NNW winds chop up exposed beaches or open coast maxes out. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay.",
           "shortExplanation": "Cantinho da Baia is the call for after work (16:30 start) — clean, consistent progression walls (0.9–1.2 m @ 12 s) with clean offshore wind (ESE 18 km/h). Watch: 10-13s at low tide is fast and shallow in the sheltered bay.",
           "warnings": [
-            "10-13s at low tide is fast and shallow in the sheltered bay",
-            "Low tide — Cantinho works best from mid tide up"
+            "10-13s at low tide is fast and shallow in the sheltered bay"
           ]
         },
         {
@@ -8086,9 +8085,9 @@
           "typicalSurfM": 1.15,
           "surfHeightSource": "Surfline",
           "faceSize": {
-            "display": "1.0–1.5 m faces",
-            "lowerM": 1,
-            "expectedM": 1.3,
+            "display": "0.9–1.5 m faces",
+            "lowerM": 0.9,
+            "expectedM": 1.2,
             "upperM": 1.5,
             "confidence": {
               "score": 0.72,
@@ -8102,7 +8101,7 @@
               ]
             },
             "explanation": [
-              "1.3 m faces expected (1.0–1.5 m range).",
+              "1.2 m faces expected (0.9–1.5 m range).",
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
@@ -8166,7 +8165,7 @@
                   "provider": "copernicus",
                   "sample_time": "2026-12-01T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.44,
+                  "height_m": 1.29,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 54,
@@ -8179,7 +8178,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.74,
+                  "height_m": 1.6,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -8192,7 +8191,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.51,
+                  "height_m": 1.37,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -8205,7 +8204,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-01T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.78,
+                  "height_m": 1.59,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -8277,8 +8276,8 @@
               },
               "model_errors": [],
               "stale_models": [],
-              "weighted_height_m": 1.6,
-              "model_prediction_m": 1.34,
+              "weighted_height_m": 1.46,
+              "model_prediction_m": 1.21,
               "provider_anchor_m": 1.15,
               "blend_weight": 0.72,
               "condition_class": "medium",
@@ -8289,7 +8288,7 @@
                 "periodComponent": 0.075,
                 "agreementFactor": 0.45,
                 "label": "medium",
-                "widthM": 0.5730089136790338
+                "widthM": 0.5335637005517732
               },
               "component_clusters": [
                 {
@@ -8434,7 +8433,7 @@
             "suit": "4/3",
             "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
           },
-          "explanation": "Cantinho da Baia: 0.9–1.4 m @ 12 s, 100/100 consistency, with clean cross-off wind (SE 18 km/h). Best for high wave count and clean progression walls when N/NNW winds are chopping up exposed beaches. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide + solid swell energy — expect closeouts and waves clumping together.",
+          "explanation": "Cantinho da Baia: 0.9–1.4 m @ 12 s, 100/100 consistency, with clean cross-off wind (SE 18 km/h). Best for high wave count and clean walling rights when N/NNW winds chop up exposed beaches or open coast maxes out. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide + solid swell energy — expect closeouts and waves clumping together.",
           "shortExplanation": "Cantinho da Baia (lunch) is the best shot on the coast at 0.9–1.4 m @ 12 s, with clean cross-off wind (SE 18 km/h). 10-13s at low tide is fast and shallow in the sheltered bay. Give Surfline or MEO Beachcam a quick look before leaving.",
           "warnings": [
             "10-13s at low tide is fast and shallow in the sheltered bay",
@@ -12729,7 +12728,7 @@
           "spotId": "cantinho",
           "windowEnd": "13:20",
           "qualityScore": 91,
-          "conditionsScore": 66,
+          "conditionsScore": 65,
           "preferenceScore": 4.2,
           "scoreBreakdown": [
             {
@@ -12742,7 +12741,7 @@
             },
             {
               "label": "Tide & swell angle",
-              "points": 13
+              "points": 12
             },
             {
               "label": "Wave count & consistency",
@@ -12803,7 +12802,7 @@
           "window": "Lunch",
           "windowRaw": "Lunch",
           "windowTime": "12:20",
-          "score": 70.2,
+          "score": 69.2,
           "sessionLabel": "Safe fun",
           "sessionLabelRaw": "safe fun",
           "confidenceLabel": "High confidence",
@@ -13087,10 +13086,10 @@
           "typicalSurfM": 1.05,
           "surfHeightSource": "Surfline",
           "faceSize": {
-            "display": "0.9–1.4 m faces",
-            "lowerM": 0.9,
+            "display": "0.8–1.3 m faces",
+            "lowerM": 0.8,
             "expectedM": 1.1,
-            "upperM": 1.4,
+            "upperM": 1.3,
             "confidence": {
               "score": 0.8,
               "label": "high",
@@ -13103,7 +13102,7 @@
               ]
             },
             "explanation": [
-              "1.1 m faces expected (0.9–1.4 m range).",
+              "1.1 m faces expected (0.8–1.3 m range).",
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models agree closely on direction and speed.",
@@ -13167,7 +13166,7 @@
                   "provider": "copernicus",
                   "sample_time": "2026-12-02T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.19,
+                  "height_m": 1.07,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 54,
@@ -13180,7 +13179,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.52,
+                  "height_m": 1.43,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -13193,7 +13192,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.28,
+                  "height_m": 1.19,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -13206,7 +13205,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T13:00",
                   "minutes_from_requested": 20,
-                  "height_m": 1.44,
+                  "height_m": 1.3,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -13278,8 +13277,8 @@
               },
               "model_errors": [],
               "stale_models": [],
-              "weighted_height_m": 1.37,
-              "model_prediction_m": 1.14,
+              "weighted_height_m": 1.26,
+              "model_prediction_m": 1.05,
               "provider_anchor_m": 1.05,
               "blend_weight": 0.72,
               "condition_class": "short",
@@ -13290,7 +13289,7 @@
                 "periodComponent": 0.14149998482316734,
                 "agreementFactor": 0.38,
                 "label": "medium",
-                "widthM": 0.4188796849022913
+                "widthM": 0.3952471666991848
               },
               "component_clusters": [
                 {
@@ -14220,8 +14219,8 @@
           "spot": "Cantinho da Baia",
           "spotId": "cantinho",
           "windowEnd": "17:30",
-          "qualityScore": 80,
-          "conditionsScore": 48,
+          "qualityScore": 81,
+          "conditionsScore": 50,
           "preferenceScore": 4.2,
           "scoreBreakdown": [
             {
@@ -14234,7 +14233,7 @@
             },
             {
               "label": "Tide & swell angle",
-              "points": -3
+              "points": -1
             },
             {
               "label": "Wave count & consistency",
@@ -14256,7 +14255,7 @@
           "consensus": {
             "adjustment": -0.6,
             "usable": true,
-            "difference": -12,
+            "difference": -13,
             "agreement": "agreement",
             "explanation": "4Shor agrees with our conditions call.",
             "relevance": 0.5,
@@ -14295,7 +14294,7 @@
           "window": "After work (16:30 start)",
           "windowRaw": "After work",
           "windowTime": "16:30",
-          "score": 52.2,
+          "score": 54.2,
           "sessionLabel": "Safe fun",
           "sessionLabelRaw": "safe fun",
           "confidenceLabel": "High confidence",
@@ -14579,10 +14578,10 @@
           "typicalSurfM": 1.05,
           "surfHeightSource": "Surfline",
           "faceSize": {
-            "display": "0.9–1.4 m faces",
-            "lowerM": 0.9,
+            "display": "0.8–1.3 m faces",
+            "lowerM": 0.8,
             "expectedM": 1.1,
-            "upperM": 1.4,
+            "upperM": 1.3,
             "confidence": {
               "score": 0.72,
               "label": "medium",
@@ -14595,7 +14594,7 @@
               ]
             },
             "explanation": [
-              "1.1 m faces expected (0.9–1.4 m range).",
+              "1.1 m faces expected (0.8–1.3 m range).",
               "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
               "Wave models broadly agree but differ on some components.",
               "Wind models differ moderately.",
@@ -14659,7 +14658,7 @@
                   "provider": "copernicus",
                   "sample_time": "2026-12-02T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.25,
+                  "height_m": 1.13,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 54,
@@ -14672,7 +14671,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.58,
+                  "height_m": 1.48,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -14685,7 +14684,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.32,
+                  "height_m": 1.22,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -14698,7 +14697,7 @@
                   "provider": "open-meteo",
                   "sample_time": "2026-12-02T17:00",
                   "minutes_from_requested": 30,
-                  "height_m": 1.53,
+                  "height_m": 1.38,
                   "out_of_distribution": false,
                   "stale": false,
                   "raw_rows": 48,
@@ -14770,8 +14769,8 @@
               },
               "model_errors": [],
               "stale_models": [],
-              "weighted_height_m": 1.42,
-              "model_prediction_m": 1.19,
+              "weighted_height_m": 1.31,
+              "model_prediction_m": 1.09,
               "provider_anchor_m": 1.05,
               "blend_weight": 0.72,
               "condition_class": "short",
@@ -14782,7 +14781,7 @@
                 "periodComponent": 0.12100000970065591,
                 "agreementFactor": 0.51,
                 "label": "medium",
-                "widthM": 0.5810342991055865
+                "widthM": 0.5477984269648555
               },
               "component_clusters": [
                 {
@@ -14927,11 +14926,10 @@
             "suit": "4/3",
             "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
           },
-          "explanation": "Cantinho da Baia: 0.9–1.2 m @ 11 s, 100/100 consistency, with clean offshore wind (ESE 20 km/h). Best for high wave count and clean progression walls when N/NNW winds are chopping up exposed beaches. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide — Cantinho works best from mid tide up.",
+          "explanation": "Cantinho da Baia: 0.9–1.2 m @ 11 s, 100/100 consistency, with clean offshore wind (ESE 20 km/h). Best for high wave count and clean walling rights when N/NNW winds chop up exposed beaches or open coast maxes out. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay.",
           "shortExplanation": "Cantinho da Baia is the call for after work (16:30 start) — clean, consistent progression walls (0.9–1.2 m @ 11 s) with clean offshore wind (ESE 20 km/h). Watch: 10-13s at low tide is fast and shallow in the sheltered bay.",
           "warnings": [
-            "10-13s at low tide is fast and shallow in the sheltered bay",
-            "Low tide — Cantinho works best from mid tide up"
+            "10-13s at low tide is fast and shallow in the sheltered bay"
           ]
         },
         {
@@ -25667,7 +25665,7 @@
     "quote": "Clean walls on offer — grab the board and go."
   },
   "conversationalSummary": {
-    "text": "Pedro’s report for TODAY: Green light to go—Cantinho da Baia after work from around 16:30 looks like the best bet for clean, manageable wave size with decent offshore wind. Just be mindful that when it’s down at low tide the pace can feel fast and shallow in the sheltered bay, so it’s best from mid tide up. I’d check the Surfline and MEO Beachcam views before leaving and lock it in if the setup looks as clean as expected.",
+    "text": "TODAY I’d go after work from Cantinho da Baia—winds look clean and the tide’s rising, so you should get that sheltered, solid wave size. Just make a quick Surfline/MEO Beachcam check before you leave since low tide can run fast and shallow in the bay. If it looks notably messier than expected on the cams, cancel the plan, but otherwise it’s a safe “go” session.",
     "provider": "openai",
     "model": "gpt-5.4-nano",
     "cacheHit": false
@@ -25676,8 +25674,8 @@
     "spot": "Cantinho da Baia",
     "spotId": "cantinho",
     "windowEnd": "17:30",
-    "qualityScore": 81,
-    "conditionsScore": 49,
+    "qualityScore": 82,
+    "conditionsScore": 51,
     "preferenceScore": 4.2,
     "scoreBreakdown": [
       {
@@ -25690,7 +25688,7 @@
       },
       {
         "label": "Tide & swell angle",
-        "points": -3
+        "points": -1
       },
       {
         "label": "Wave count & consistency",
@@ -25710,9 +25708,9 @@
       }
     ],
     "consensus": {
-      "adjustment": -1.2,
+      "adjustment": -1.3,
       "usable": true,
-      "difference": -25,
+      "difference": -26,
       "agreement": "mixed",
       "explanation": "4Shor is slightly lower than our physical score.",
       "relevance": 0.5,
@@ -25751,7 +25749,7 @@
     "window": "After work (16:30 start)",
     "windowRaw": "After work",
     "windowTime": "16:30",
-    "score": 53.2,
+    "score": 55.2,
     "sessionLabel": "Safe fun",
     "sessionLabelRaw": "safe fun",
     "confidenceLabel": "High confidence",
@@ -26035,9 +26033,9 @@
     "typicalSurfM": 1.05,
     "surfHeightSource": "Surfline",
     "faceSize": {
-      "display": "1.0–1.4 m faces",
-      "lowerM": 1,
-      "expectedM": 1.2,
+      "display": "0.9–1.4 m faces",
+      "lowerM": 0.9,
+      "expectedM": 1.1,
       "upperM": 1.4,
       "confidence": {
         "score": 0.72,
@@ -26051,7 +26049,7 @@
         ]
       },
       "explanation": [
-        "1.2 m faces expected (1.0–1.4 m range).",
+        "1.1 m faces expected (0.9–1.4 m range).",
         "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
         "Wave models broadly agree but differ on some components.",
         "Wind models differ moderately.",
@@ -26115,7 +26113,7 @@
             "provider": "copernicus",
             "sample_time": "2026-12-01T17:00",
             "minutes_from_requested": 30,
-            "height_m": 1.38,
+            "height_m": 1.24,
             "out_of_distribution": false,
             "stale": false,
             "raw_rows": 54,
@@ -26128,7 +26126,7 @@
             "provider": "open-meteo",
             "sample_time": "2026-12-01T17:00",
             "minutes_from_requested": 30,
-            "height_m": 1.7,
+            "height_m": 1.57,
             "out_of_distribution": false,
             "stale": false,
             "raw_rows": 48,
@@ -26141,7 +26139,7 @@
             "provider": "open-meteo",
             "sample_time": "2026-12-01T17:00",
             "minutes_from_requested": 30,
-            "height_m": 1.4,
+            "height_m": 1.28,
             "out_of_distribution": false,
             "stale": false,
             "raw_rows": 48,
@@ -26154,7 +26152,7 @@
             "provider": "open-meteo",
             "sample_time": "2026-12-01T17:00",
             "minutes_from_requested": 30,
-            "height_m": 1.69,
+            "height_m": 1.52,
             "out_of_distribution": false,
             "stale": false,
             "raw_rows": 48,
@@ -26226,8 +26224,8 @@
         },
         "model_errors": [],
         "stale_models": [],
-        "weighted_height_m": 1.53,
-        "model_prediction_m": 1.28,
+        "weighted_height_m": 1.4,
+        "model_prediction_m": 1.17,
         "provider_anchor_m": 1.05,
         "blend_weight": 0.72,
         "condition_class": "medium",
@@ -26238,7 +26236,7 @@
           "periodComponent": 0.19049997892230747,
           "agreementFactor": 0.41,
           "label": "medium",
-          "widthM": 0.49768378205062785
+          "widthM": 0.46537807503500134
         },
         "component_clusters": [
           {
@@ -26374,11 +26372,10 @@
       "suit": "4/3",
       "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
     },
-    "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean progression walls when N/NNW winds are chopping up exposed beaches. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide — Cantinho works best from mid tide up.",
+    "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean walling rights when N/NNW winds chop up exposed beaches or open coast maxes out. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay.",
     "shortExplanation": "Cantinho da Baia is the call for after work (16:30 start) — clean, consistent progression walls (0.9–1.2 m @ 12 s) with clean offshore wind (ESE 18 km/h). Watch: 10-13s at low tide is fast and shallow in the sheltered bay.",
     "warnings": [
-      "10-13s at low tide is fast and shallow in the sheltered bay",
-      "Low tide — Cantinho works best from mid tide up"
+      "10-13s at low tide is fast and shallow in the sheltered bay"
     ]
   },
   "ranked": [
@@ -28582,8 +28579,8 @@
       "spot": "Cantinho da Baia",
       "spotId": "cantinho",
       "windowEnd": "17:30",
-      "qualityScore": 81,
-      "conditionsScore": 49,
+      "qualityScore": 82,
+      "conditionsScore": 51,
       "preferenceScore": 4.2,
       "scoreBreakdown": [
         {
@@ -28596,7 +28593,7 @@
         },
         {
           "label": "Tide & swell angle",
-          "points": -3
+          "points": -1
         },
         {
           "label": "Wave count & consistency",
@@ -28616,9 +28613,9 @@
         }
       ],
       "consensus": {
-        "adjustment": -1.2,
+        "adjustment": -1.3,
         "usable": true,
-        "difference": -25,
+        "difference": -26,
         "agreement": "mixed",
         "explanation": "4Shor is slightly lower than our physical score.",
         "relevance": 0.5,
@@ -28657,7 +28654,7 @@
       "window": "After work (16:30 start)",
       "windowRaw": "After work",
       "windowTime": "16:30",
-      "score": 53.2,
+      "score": 55.2,
       "sessionLabel": "Safe fun",
       "sessionLabelRaw": "safe fun",
       "confidenceLabel": "High confidence",
@@ -28941,9 +28938,9 @@
       "typicalSurfM": 1.05,
       "surfHeightSource": "Surfline",
       "faceSize": {
-        "display": "1.0–1.4 m faces",
-        "lowerM": 1,
-        "expectedM": 1.2,
+        "display": "0.9–1.4 m faces",
+        "lowerM": 0.9,
+        "expectedM": 1.1,
         "upperM": 1.4,
         "confidence": {
           "score": 0.72,
@@ -28957,7 +28954,7 @@
           ]
         },
         "explanation": [
-          "1.2 m faces expected (1.0–1.4 m range).",
+          "1.1 m faces expected (0.9–1.4 m range).",
           "Copernicus IBI-Waves (3 km regional, MFWAM family) is included; the MFWAM family is counted once, not twice.",
           "Wave models broadly agree but differ on some components.",
           "Wind models differ moderately.",
@@ -29021,7 +29018,7 @@
               "provider": "copernicus",
               "sample_time": "2026-12-01T17:00",
               "minutes_from_requested": 30,
-              "height_m": 1.38,
+              "height_m": 1.24,
               "out_of_distribution": false,
               "stale": false,
               "raw_rows": 54,
@@ -29034,7 +29031,7 @@
               "provider": "open-meteo",
               "sample_time": "2026-12-01T17:00",
               "minutes_from_requested": 30,
-              "height_m": 1.7,
+              "height_m": 1.57,
               "out_of_distribution": false,
               "stale": false,
               "raw_rows": 48,
@@ -29047,7 +29044,7 @@
               "provider": "open-meteo",
               "sample_time": "2026-12-01T17:00",
               "minutes_from_requested": 30,
-              "height_m": 1.4,
+              "height_m": 1.28,
               "out_of_distribution": false,
               "stale": false,
               "raw_rows": 48,
@@ -29060,7 +29057,7 @@
               "provider": "open-meteo",
               "sample_time": "2026-12-01T17:00",
               "minutes_from_requested": 30,
-              "height_m": 1.69,
+              "height_m": 1.52,
               "out_of_distribution": false,
               "stale": false,
               "raw_rows": 48,
@@ -29132,8 +29129,8 @@
           },
           "model_errors": [],
           "stale_models": [],
-          "weighted_height_m": 1.53,
-          "model_prediction_m": 1.28,
+          "weighted_height_m": 1.4,
+          "model_prediction_m": 1.17,
           "provider_anchor_m": 1.05,
           "blend_weight": 0.72,
           "condition_class": "medium",
@@ -29144,7 +29141,7 @@
             "periodComponent": 0.19049997892230747,
             "agreementFactor": 0.41,
             "label": "medium",
-            "widthM": 0.49768378205062785
+            "widthM": 0.46537807503500134
           },
           "component_clusters": [
             {
@@ -29280,11 +29277,10 @@
         "suit": "4/3",
         "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
       },
-      "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean progression walls when N/NNW winds are chopping up exposed beaches. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay; Low tide — Cantinho works best from mid tide up.",
+      "explanation": "Cantinho da Baia: 0.9–1.2 m @ 12 s, 100/100 consistency, with clean offshore wind (ESE 18 km/h). Best for high wave count and clean walling rights when N/NNW winds chop up exposed beaches or open coast maxes out. Watch out for: 10-13s at low tide is fast and shallow in the sheltered bay.",
       "shortExplanation": "Cantinho da Baia is the call for after work (16:30 start) — clean, consistent progression walls (0.9–1.2 m @ 12 s) with clean offshore wind (ESE 18 km/h). Watch: 10-13s at low tide is fast and shallow in the sheltered bay.",
       "warnings": [
-        "10-13s at low tide is fast and shallow in the sheltered bay",
-        "Low tide — Cantinho works best from mid tide up"
+        "10-13s at low tide is fast and shallow in the sheltered bay"
       ]
     },
     {
