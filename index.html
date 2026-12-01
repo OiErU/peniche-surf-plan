@@ -2549,6 +2549,22 @@ a { color: inherit; text-underline-offset: 3px; }
   box-shadow: 0 2px 8px -2px rgba(43, 26, 20, 0.18), 0 1px 2px rgba(43, 26, 20, 0.08);
 }
 
+.spot-sheet-view {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 16px;
+}
+.spot-sheet-view .recommendation {
+  padding: 0;
+}
+.spot-sheet-view .below-fold {
+  padding: 0;
+}
+.spot-sheet-view .sun-tide-card {
+  margin: 0;
+}
+
 .page-footer {
   display: flex;
   justify-content: space-between;
@@ -2842,6 +2858,48 @@ a { color: inherit; text-underline-offset: 3px; }
     }
   }
 
+  function openSpotSheet(day, spotId) {
+    const dayIdx = day.dataset.dayIndex;
+    const heroTpl = document.getElementById(`spot-hero-${dayIdx}-${spotId}`);
+    const detailTpl = document.getElementById(`spot-detail-${dayIdx}-${spotId}`);
+    const bottomTpl = document.getElementById(`spot-bottom-${dayIdx}-${spotId}`);
+    const sheet = document.querySelector('[data-cam-sheet]');
+    const sheetBody = sheet?.querySelector('[data-cam-sheet-body]');
+    if (!heroTpl || !detailTpl || !sheet || !sheetBody) return false;
+
+    const wrap = document.createElement('div');
+    wrap.className = 'spot-sheet-view';
+    wrap.dataset.spotSheet = spotId;
+    wrap.dataset.dayIndex = dayIdx;
+
+    const heroSlot = document.createElement('div');
+    heroSlot.setAttribute('data-active-hero-slot', '');
+    heroSlot.appendChild(heroTpl.content.cloneNode(true));
+
+    const detailSlot = document.createElement('div');
+    detailSlot.setAttribute('data-active-detail-slot', '');
+    detailSlot.appendChild(detailTpl.content.cloneNode(true));
+
+    wrap.appendChild(heroSlot);
+    wrap.appendChild(detailSlot);
+
+    if (bottomTpl) {
+      const bottomSlot = document.createElement('div');
+      bottomSlot.setAttribute('data-active-bottom-slot', '');
+      bottomSlot.appendChild(bottomTpl.content.cloneNode(true));
+      wrap.appendChild(bottomSlot);
+    }
+
+    sheet.setAttribute('aria-label', `${spotId} forecast details`);
+    sheetBody.replaceChildren(wrap);
+    sheetBody.scrollTop = 0;
+    sheet.hidden = false;
+    updateLiveNowMarkers();
+    sheet.querySelector('[data-cam-sheet-close]')?.focus();
+    if (status) status.textContent = `Opened ${spotId} details`;
+    return true;
+  }
+
   function swapSpotView(day, spotId) {
     const deck = day.querySelector('[data-hero-deck]');
     if (deck) {
@@ -2852,34 +2910,8 @@ a { color: inherit; text-underline-offset: 3px; }
         return;
       }
     }
-    const dayIdx = day.dataset.dayIndex;
-    const heroTpl = document.getElementById(`spot-hero-${dayIdx}-${spotId}`);
-    const detailTpl = document.getElementById(`spot-detail-${dayIdx}-${spotId}`);
-    const bottomTpl = document.getElementById(`spot-bottom-${dayIdx}-${spotId}`);
-    const heroSlot = day.querySelector('[data-active-hero-slot]');
-    const detailSlot = day.querySelector('[data-active-detail-slot]');
-    const bottomSlot = day.querySelector('[data-active-bottom-slot]');
-    if (!heroTpl || !detailTpl || !heroSlot || !detailSlot) return;
-
-    const hero = heroSlot.querySelector('[data-hero-card]');
-    const apply = () => {
-      heroSlot.replaceChildren(heroTpl.content.cloneNode(true));
-      detailSlot.replaceChildren(detailTpl.content.cloneNode(true));
-      if (bottomTpl && bottomSlot) bottomSlot.replaceChildren(bottomTpl.content.cloneNode(true));
-      day.querySelectorAll('[data-spot-tile]').forEach((tile) => {
-        const isSelected = tile.dataset.spotTile === spotId;
-        tile.hidden = isSelected;
-        tile.setAttribute('aria-pressed', String(isSelected));
-      });
-      if (status) status.textContent = `Showing ${spotId}`;
-    };
-
-    if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      hero.classList.add('is-swapping');
-      setTimeout(apply, 110);
-    } else {
-      apply();
-    }
+    // Non-top-3 spots slide up in a dedicated iOS sheet so the Top 3 Hero Deck stays untouched
+    if (openSpotSheet(day, spotId)) return;
   }
 
   const chunkCache = new Map();
@@ -3454,8 +3486,8 @@ a { color: inherit; text-underline-offset: 3px; }
 
     const winBtn = event.target.closest('[data-window-select]');
     if (winBtn) {
-      const day = currentDay();
-      if (day) selectWindow(day, winBtn);
+      const scope = winBtn.closest('[data-spot-sheet]') || currentDay();
+      if (scope) selectWindow(scope, winBtn);
       return;
     }
 
