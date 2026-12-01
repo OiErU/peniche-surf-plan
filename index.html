@@ -2997,7 +2997,7 @@ a { color: inherit; text-underline-offset: 3px; }
    <div class="checkin-picker" data-checkin-picker="spot" hidden role="group" aria-label="Spot">
     <div class="checkin-picker-head">
      <span class="checkin-picker-label">Spot</span>
-     <span class="checkin-picker-meta">Tap to pick</span>
+     <span class="checkin-picker-meta" data-checkin-spot-meta>Tap to pick</span>
     </div>
     <div class="checkin-picker-grid is-2col">
      <button type="button" class="checkin-option" data-checkin-spot="cantinho" data-spot-label="Cantinho da Baia" aria-pressed="true"><span>Cantinho da Baia</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="meio-da-baia" data-spot-label="Meio da Baia" aria-pressed="false"><span>Meio da Baia</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="lagide" data-spot-label="Lagide" aria-pressed="false"><span>Lagide</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="cerro" data-spot-label="Cerro" aria-pressed="false"><span>Cerro</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="baleal" data-spot-label="Baleal" aria-pressed="false"><span>Baleal</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="molhe-leste" data-spot-label="Molhe Leste" aria-pressed="false"><span>Molhe Leste</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="belgas" data-spot-label="Rey Cortiço" aria-pressed="false"><span>Rey Cortiço</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="almagreira" data-spot-label="Pico da Mota" aria-pressed="false"><span>Pico da Mota</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="supertubos" data-spot-label="Supertubos" aria-pressed="false"><span>Supertubos</span><span class="checkin-check" aria-hidden="true">✓</span></button><button type="button" class="checkin-option" data-checkin-spot="ericeira-ribeira-dilhas" data-spot-label="Ribeira d&#39;Ilhas" aria-pressed="false"><span>Ribeira d&#39;Ilhas</span><span class="checkin-check" aria-hidden="true">✓</span></button>
@@ -95158,15 +95158,16 @@ a { color: inherit; text-underline-offset: 3px; }
   function buildCheckinHref(payload) {
     const isSkipped = payload.outcome === 'skipped' || payload.spotId === 'skipped';
     if (isSkipped) {
+      const spotList = payload.spotIds?.length ? payload.spotIds : (payload.spotId && payload.spotId !== 'skipped' ? [payload.spotId] : []);
       const titleParts = [`skipped:${payload.date}`];
-      if (payload.spotId && payload.spotId !== 'skipped') titleParts.push(`spot:${payload.spotId}`);
+      if (spotList.length) titleParts.push(`spot:${spotList.join(', ')}`);
       if (payload.forecastGrade) titleParts.push(`call:${payload.forecastGrade}`);
       if (payload.skipReasons?.length) titleParts.push(`reasons:${payload.skipReasons.join(', ')}`);
       const body = [
         `date: ${payload.date}`,
         'outcome: skipped',
         payload.recommendedSpotId ? `recommended_spot: ${payload.recommendedSpotId}` : null,
-        payload.spotId && payload.spotId !== 'skipped' ? `checked_spot: ${payload.spotId}` : null,
+        spotList.length ? `checked_spots: ${spotList.join(', ')}` : null,
         payload.forecastGrade ? `forecast_grade: ${payload.forecastGrade}` : null,
         payload.skipReasons?.length ? `skip_reasons: ${payload.skipReasons.join(', ')}` : null,
       ].filter(Boolean).join('\n');
@@ -95197,12 +95198,15 @@ a { color: inherit; text-underline-offset: 3px; }
     const date = isYesterday
       ? (panel.dataset.checkinYesterday || panel.dataset.checkinDate || '')
       : (panel.dataset.checkinToday || panel.dataset.checkinDate || days[0]?.dataset.day || '');
-    const spotBtn = panel.querySelector('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]');
+    const spotBtns = [...panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]')];
+    const spotBtn = spotBtns[0] || null;
     const starBtn = panel.querySelector('[data-checkin-stars][aria-pressed="true"]');
     const waveBtn = panel.querySelector('[data-checkin-waves][aria-pressed="true"]');
     const gradeBtn = panel.querySelector('[data-checkin-grade][aria-pressed="true"]');
     const tags = [...panel.querySelectorAll('[data-checkin-tag][aria-pressed="true"]')].map((b) => b.dataset.checkinTag).filter(Boolean);
     const skipReasons = [...panel.querySelectorAll('[data-checkin-reason][aria-pressed="true"]')].map((b) => b.dataset.checkinReason).filter(Boolean);
+    const spotIds = spotBtns.map((b) => b.dataset.checkinSpot).filter(Boolean);
+    const spotNames = spotBtns.map((b) => b.dataset.spotLabel).filter(Boolean);
     const spotId = spotBtn?.dataset.checkinSpot || panel.dataset.recommendedSpot || '';
     const spotName = spotBtn?.dataset.spotLabel || panel.dataset.recommendedName || spotId;
     return {
@@ -95211,7 +95215,9 @@ a { color: inherit; text-underline-offset: 3px; }
       outcome: mode,
       recommendedSpotId: panel.dataset.recommendedSpot || '',
       spotId,
+      spotIds: spotIds.length ? spotIds : (spotId ? [spotId] : []),
       spotName,
+      spotNames: spotNames.length ? spotNames : (spotName ? [spotName] : []),
       stars: Number(starBtn?.dataset.checkinStars || 4),
       waves: waveBtn?.dataset.checkinWaves || '10-15',
       tags,
@@ -95248,8 +95254,25 @@ a { color: inherit; text-underline-offset: 3px; }
     if (eyebrow) {
       eyebrow.textContent = `${payload.isYesterday ? "Yesterday's" : "Today's"} log · tap any word to change it`;
     }
+    const formatSpotList = (names) => {
+      if (!names || !names.length) return '';
+      if (names.length === 1) return names[0];
+      if (names.length === 2) return `${names[0]} & ${names[1]}`;
+      return `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+    };
     panel.querySelectorAll('[data-checkin-slot="spot"]').forEach((el) => {
-      if (payload.spotName) el.textContent = payload.spotName;
+      const text = isSkipped ? formatSpotList(payload.spotNames) : payload.spotName;
+      if (text) el.textContent = text;
+    });
+    const spotMeta = panel.querySelector('[data-checkin-spot-meta]');
+    const allSpotBtns = [...panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot]')];
+    const pickedSpotCount = allSpotBtns.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
+    if (spotMeta) {
+      spotMeta.textContent = isSkipped ? `${pickedSpotCount} of 3 spots` : 'Tap to pick';
+    }
+    allSpotBtns.forEach((b) => {
+      const pressed = b.getAttribute('aria-pressed') === 'true';
+      b.classList.toggle('is-dimmed', isSkipped && pickedSpotCount >= 3 && !pressed);
     });
     const ratingSlot = panel.querySelector('[data-checkin-slot="rating"]');
     const wavesSlot = panel.querySelector('[data-checkin-slot="waves"]');
@@ -95316,6 +95339,15 @@ a { color: inherit; text-underline-offset: 3px; }
     const panel = document.querySelector('[data-checkin-panel]');
     if (!panel) return;
     const todayDate = panel.dataset.checkinDate;
+    // Deep-link from 19:30 Homey Pro evening nudge (#checkin or ?checkin=1)
+    if (window.location.hash === '#checkin' || new URLSearchParams(window.location.search).get('checkin') === '1') {
+      panel.hidden = false;
+      const toggle = document.querySelector('[data-surfed-toggle]');
+      if (toggle) toggle.setAttribute('aria-expanded', 'true');
+      syncCheckinSentence(panel);
+      setTimeout(() => panel.scrollIntoView({ block: 'center', behavior: motion() }), 120);
+      return;
+    }
     const saved = readSurfedCheckin();
     if (saved?.date === todayDate) return;
 
@@ -95685,6 +95717,11 @@ a { color: inherit; text-underline-offset: 3px; }
       if (panel) {
         panel.dataset.checkinModeState = modeBtn.dataset.checkinMode;
         panel.querySelectorAll('[data-checkin-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b === modeBtn)));
+        // When switching back to surfed mode, collapse multi-selected spots to the first selected spot
+        if (modeBtn.dataset.checkinMode === 'surfed') {
+          const picked = [...panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]')];
+          picked.slice(1).forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        }
         setCheckinPicker(panel, null);
         syncCheckinSentence(panel);
       }
@@ -95705,11 +95742,23 @@ a { color: inherit; text-underline-offset: 3px; }
     if (spotPill) {
       const panel = spotPill.closest('[data-checkin-panel]');
       if (panel) {
-        panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot]').forEach((b) => {
-          b.setAttribute('aria-pressed', String(b === spotPill));
-        });
-        syncCheckinSentence(panel);
-        setCheckinPicker(panel, panel.dataset.checkinModeState === 'skipped' ? 'grade' : 'rating');
+        const isSkippedMode = panel.dataset.checkinModeState === 'skipped';
+        if (isSkippedMode) {
+          const isPressed = spotPill.getAttribute('aria-pressed') === 'true';
+          const selected = [...panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot][aria-pressed="true"]')];
+          if (isPressed) {
+            if (selected.length > 1) spotPill.setAttribute('aria-pressed', 'false');
+          } else if (selected.length < 3) {
+            spotPill.setAttribute('aria-pressed', 'true');
+          }
+          syncCheckinSentence(panel);
+        } else {
+          panel.querySelectorAll('[data-checkin-picker="spot"] [data-checkin-spot]').forEach((b) => {
+            b.setAttribute('aria-pressed', String(b === spotPill));
+          });
+          syncCheckinSentence(panel);
+          setCheckinPicker(panel, 'rating');
+        }
       }
       return;
     }
