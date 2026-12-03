@@ -8,7 +8,7 @@
         "end": 1035,
         "estimated": true
       },
-      "status": "degraded",
+      "status": "ok",
       "verdict": {
         "state": "go",
         "label": "Go bodyboarding",
@@ -7562,7 +7562,7 @@
         "end": 1034,
         "estimated": true
       },
-      "status": "degraded",
+      "status": "ok",
       "verdict": {
         "state": "go",
         "label": "Go bodyboarding",
@@ -20655,13 +20655,11 @@
   "generatedAt": "2026-12-03 15:00 Portugal time",
   "generatedAtUtc": "2026-12-03T15:00:00.000Z",
   "displayTimezone": "Europe/Lisbon",
-  "status": "degraded",
+  "status": "ok",
   "dataQuality": {
-    "degraded": true,
+    "degraded": false,
     "warnings": [],
-    "errors": [
-      "Tide data for target date 2026-12-03 is missing or incomplete in the cache. Run `npm run tides:fetch` to update it."
-    ],
+    "errors": [],
     "excludedSpots": [],
     "excludedWindows": [],
     "fallbackSourcesUsed": []
@@ -20684,7 +20682,7 @@
     "text": "It’s TODAY and I’m saying GO for Lagide after work starting around 16:30—the cam read looked clean with proper peeling lines, and the wind should be nicely offshore. Just bear in mind the low-rising tide can get a bit technical around the lowest part of the cycle on the reef shelves, so it’s more of a focused session than a cruise. I’ll check the Surfline/MEO cams before I leave, but if they still look anything like that, I’m heading in.",
     "provider": "openai",
     "model": "gpt-5.4-nano",
-    "cacheHit": false
+    "cacheHit": true
   },
   "best": {
     "spot": "Lagide",
