@@ -3211,7 +3211,7 @@ body.is-sheet-open {
     animation: none !important;
   }
 }
-</style></head><body data-generated-at="2026-12-15 07:30 Portugal time" data-build-id="1797320267225"><a class="skip-link" href="#forecast-main">Skip to forecast</a><div class="c2-shell"><header class="app-header"><nav class="forecast-days" aria-label="Forecast days"><button type="button" data-day-select="2026-12-15" aria-pressed="true" aria-label="Today, Tue 15 Dec"><span class="forecast-day-relative" data-day-relative>Today</span><span class="forecast-day-date" data-day-date>Tue 15 Dec</span></button><button type="button" data-day-select="2026-12-16" aria-pressed="false" aria-label="Tomorrow, Wed 16 Dec"><span class="forecast-day-relative" data-day-relative>Tomorrow</span><span class="forecast-day-date" data-day-date>Wed 16 Dec</span></button></nav></header><div id="peninsula"></div><script>(function mount(days) {
+</style></head><body data-generated-at="2026-12-15 07:30 Portugal time" data-build-id="1797320326952"><a class="skip-link" href="#forecast-main">Skip to forecast</a><div class="c2-shell"><header class="app-header"><nav class="forecast-days" aria-label="Forecast days"><button type="button" data-day-select="2026-12-15" aria-pressed="true" aria-label="Today, Tue 15 Dec"><span class="forecast-day-relative" data-day-relative>Today</span><span class="forecast-day-date" data-day-date>Tue 15 Dec</span></button><button type="button" data-day-select="2026-12-16" aria-pressed="false" aria-label="Tomorrow, Wed 16 Dec"><span class="forecast-day-relative" data-day-relative>Tomorrow</span><span class="forecast-day-date" data-day-date>Wed 16 Dec</span></button></nav></header><div id="peninsula" style="min-height:52px"></div><script>(function mount(days) {
   // Schematic coordinates, indicative MSL bands, shape weights and preferred incoming bearings.
   const profiles = [
     ["lagide", "Lagide", "Point reef", 292, 66, -0.1, 0.85, 0.67, 0.65, 305],
@@ -3265,8 +3265,8 @@ body.is-sheet-open {
     ],
     [
       "baleal",
-      "Baleal Reef",
-      "Outer reef",
+      "Baleal Reef (proxy)",
+      "Outer ledge",
       237,
       57,
       -0.15,
@@ -3287,7 +3287,7 @@ body.is-sheet-open {
       0.64,
       295,
     ],
-    ["cerro", "Cerro", "Reef slab", 331, 99, 0.05, 0.8, 0.98, 0.96, 305],
+    ["cerro", "Cerro", "Reef slab", 337, 48, 0.05, 0.8, 0.98, 0.96, 305],
   ].map(([id, name, bed, x, y, low, high, hollow, ramp, bearing]) => ({
     id,
     name,
@@ -3333,7 +3333,7 @@ body.is-sheet-open {
  #metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:8px 0}#metrics b{display:block;font-size:18px}
  #wave{background:#073148;border-radius:9px}#notice{min-height:34px}
  @media(max-width:740px){dialog{height:100dvh;border-radius:0;margin:0}main{display:block;max-width:460px;margin:auto}header{padding-top:calc(6px + env(safe-area-inset-top))}aside{padding-bottom:calc(24px + env(safe-area-inset-bottom))}}
- </style><button id="launch">◎ &nbsp; Peniche swell map <span>8 breaks ↗</span></button><dialog aria-label="Peniche bodyboard forecast"><header><strong>Peniche</strong><button id="theme">Sunlight</button><button id="jump">Rankings ↓</button><button id="close">Done</button></header><main><section><div id="chart"><canvas width="820" height="540"></canvas></div><footer><span>● Offshore / cross-off</span><span style="color:var(--sub)">○ Other · arrows show flow</span></footer><div class="line"><select aria-label="Forecast date"></select><time></time><button id="now">Now ↺</button></div><div id="plot"><svg viewBox="0 0 400 62"></svg><input aria-label="Lisbon time" type="range" min="0" max="1439"></div><footer>00<span>06</span><span>12</span><span>18</span>24</footer><p id="sun"></p><div id="flow"></div><h2></h2><canvas id="wave" width="820" height="146"></canvas><div id="metrics"></div><p id="notice"></p></section><aside><div class="line"><h2>Best break</h2><b id="stamp"></b></div><div id="rank"></div><p>Bodyboard scores use the planner’s nearest forecast within 60 minutes. Times are local to Peniche. Gaps mean no coverage.</p><p>Teal band = suggested tide range. Gold = preferred session. Tide is interpolated from forecast samples relative to mean sea level. White dot marks now.</p><p>Map, seabed and wave shapes are schematic. Hollow and ramp indices estimate shape from swell angle, size, period, wind and tide. Check the planner’s warnings and cameras before heading out.</p></aside></main></dialog>`;
+ </style><button id="launch">◎ &nbsp; Peniche swell map <span>8 breaks ↗</span></button><dialog aria-label="Peniche bodyboard forecast"><header><strong>Peniche</strong><button id="theme">Sunlight</button><button id="jump">Rankings ↓</button><button id="close">Done</button></header><main><section><div id="chart"><canvas width="820" height="540"></canvas></div><footer><span><i style="color:#24bb94">●</i> Offshore / cross-off</span><span style="color:var(--sub)"><i style="color:#ec9950">●</i> Other · arrows show flow</span></footer><div class="line"><select aria-label="Forecast date"></select><time></time><button id="now">Now ↺</button></div><div id="plot"><svg viewBox="0 0 400 62"></svg><input aria-label="Lisbon time" type="range" min="0" max="1439"></div><footer>00<span>06</span><span>12</span><span>18</span>24</footer><p id="sun"></p><div id="flow"></div><h2></h2><canvas id="wave" width="820" height="146"></canvas><div id="metrics"></div><p id="notice"></p></section><aside><div class="line"><h2>Best break</h2><b id="stamp"></b></div><div id="rank"></div><p>Bodyboard scores use the planner’s nearest forecast within 60 minutes. Times are local to Peniche. Gaps mean no coverage.</p><p>Teal band = suggested tide range. Gold = preferred session. Tide is interpolated from forecast samples relative to mean sea level. White dot marks now.</p><p>The outer reef preview uses the nearby Baleal beach forecast as a proxy. Cyan lines show primary swell, lilac shows secondary when available. Estimated energy uses one deep-water wavelength per metre of crest. Map, seabed and wave shapes are schematic. Hollow and ramp indices estimate shape from swell angle, size, period, wind and tide. Check the planner’s warnings and cameras before heading out.</p></aside></main></dialog>`;
   const $ = (s) => root.querySelector(s),
     dialog = $("dialog"),
     slider = $("input"),
@@ -3550,10 +3550,15 @@ body.is-sheet-open {
               : 0.55)
         : null;
     const index = (k) => (shape == null ? null : Math.round(shape * k * 100));
+    // E = rho g Hs² / 16 times deep-water wavelength g T² / (2 pi).
+    const primary = row?.primary;
+    const estimate = primary?.height_m && primary.period_seconds
+      ? Math.round(1025 * 9.81 ** 2 * (primary.height_m * primary.period_seconds) ** 2 / (32000 * Math.PI))
+      : null;
     $("#metrics").innerHTML = [
       ["Hollow", index(active.hollow)],
       ["Ramp", index(active.ramp)],
-      ["Energy · kJ", row?.energy],
+      [row?.energy == null ? "Est. kJ" : "Energy · kJ", row?.energy ?? estimate],
       ["Clean", clean == null ? null : Math.round(clean)],
     ]
       .map(([label, v]) => "<small>" + label + "<b>" + fmt(v) + "</b></small>")
@@ -3563,7 +3568,7 @@ body.is-sheet-open {
         " forecast · " +
         (row.warning || "Check local conditions")
       : "No nearby sample. Drag toward midday for daylight forecasts.";
-    draw(0);
+    draw(performance.now());
   }
   const ctx = $("canvas").getContext("2d"),
     wave = $("#wave").getContext("2d");
@@ -3656,7 +3661,7 @@ body.is-sheet-open {
     );
     wave.setTransform(2, 0, 0, 2, 0, 0);
     wave.clearRect(0, 0, 410, 73);
-    const slab = /reef|slab/i.test(active.bed),
+    const slab = /reef|slab|ledge/i.test(active.bed),
       x = 180 + 32 * Math.sin(s * 1.6),
       h = shape == null ? 0 : 12 + shape * 24,
       lip = h * active.hollow;
@@ -3692,7 +3697,13 @@ body.is-sheet-open {
   }
   $("#launch").onclick = () => {
     dialog.showModal();
+    dialog.scrollTop = 0;
     now();
+    if (!row) {
+      slider.value = 720;
+      following = false;
+      render();
+    }
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
       frame = requestAnimationFrame(animate);
   };
@@ -3706,8 +3717,13 @@ body.is-sheet-open {
   $("#now").onclick = now;
   select.onchange = slider.oninput = () => {
     following = false;
-    render();
+    scheduleRender();
   };
+  let pending;
+  function scheduleRender() {
+    cancelAnimationFrame(pending);
+    pending = requestAnimationFrame(render);
+  }
   setInterval(() => {
     if (dialog.open && following && !selected) now();
   }, 60000);
