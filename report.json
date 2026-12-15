@@ -71,8 +71,8 @@
           "score": 42.8,
           "sessionLabel": "Worth checking",
           "sessionLabelRaw": "check first",
-          "confidenceLabel": "High confidence",
-          "confidenceLabelRaw": "high",
+          "confidenceLabel": "Medium confidence",
+          "confidenceLabelRaw": "medium",
           "surfline": "FAIR TO GOOD",
           "providerRatings": [
             {
@@ -84,10 +84,10 @@
             },
             {
               "name": "Surf-Forecast",
-              "value": "5 / 10",
-              "detail": "6 PM · period",
-              "state": "available",
-              "starClean": true,
+              "value": "Unavailable",
+              "detail": "No session rating",
+              "state": "unavailable",
+              "starClean": null,
               "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
             },
             {
@@ -109,7 +109,7 @@
           ],
           "sourceVerdicts": {
             "surfline": "FAIR TO GOOD",
-            "surfForecast": 5,
+            "surfForecast": null,
             "swellmap": null
           },
           "surflineDetails": {
@@ -125,7 +125,7 @@
             "waterTempC": null,
             "airTempC": null
           },
-          "surfForecast": 5,
+          "surfForecast": null,
           "swellmap": null,
           "tide": {
             "status": "approximate",
@@ -606,7 +606,7 @@
           "periodS": 16,
           "windKph": 13.9,
           "windDirection": "SE",
-          "windState": "cross-off",
+          "windState": "off",
           "windStateLabel": "cross-shore",
           "windFit": "SE 14 km/h · clean offshore at Baleal",
           "windAssessment": {
@@ -620,11 +620,11 @@
             "speedKph": 13.9,
             "sector": "offshore",
             "geometricClass": "offshore",
-            "providerClass": "cross-offshore",
+            "providerClass": "offshore",
             "isSheltered": false,
             "quality": 83,
             "relativeAngleDeg": 35,
-            "conflict": true,
+            "conflict": false,
             "hardBlocked": false,
             "orientationConfidence": "known",
             "qualityBasis": "calibrated_spot_geometry",
@@ -654,9 +654,9 @@
             "alt": "Photo of Baleal surf spot"
           },
           "temperature": {
-            "waterTempC": null,
-            "airTempC": 15,
-            "source": "Surf-Forecast"
+            "waterTempC": 15.7,
+            "airTempC": null,
+            "source": "Open-Meteo"
           },
           "wetsuit": {
             "suit": "4/3",
@@ -4525,8 +4525,8 @@
           "score": 19.8,
           "sessionLabel": "Worth checking",
           "sessionLabelRaw": "check first",
-          "confidenceLabel": "High confidence",
-          "confidenceLabelRaw": "high",
+          "confidenceLabel": "Medium confidence",
+          "confidenceLabelRaw": "medium",
           "surfline": "FAIR TO GOOD",
           "providerRatings": [
             {
@@ -4538,10 +4538,10 @@
             },
             {
               "name": "Surf-Forecast",
-              "value": "5 / 10",
-              "detail": "12 PM · period",
-              "state": "available",
-              "starClean": true,
+              "value": "Unavailable",
+              "detail": "No session rating",
+              "state": "unavailable",
+              "starClean": null,
               "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
             },
             {
@@ -4563,7 +4563,7 @@
           ],
           "sourceVerdicts": {
             "surfline": "FAIR TO GOOD",
-            "surfForecast": 5,
+            "surfForecast": null,
             "swellmap": null
           },
           "surflineDetails": {
@@ -4579,7 +4579,7 @@
             "waterTempC": null,
             "airTempC": null
           },
-          "surfForecast": 5,
+          "surfForecast": null,
           "swellmap": null,
           "tide": {
             "status": "approximate",
@@ -5108,9 +5108,9 @@
             "alt": "Photo of Baleal surf spot"
           },
           "temperature": {
-            "waterTempC": null,
-            "airTempC": 13,
-            "source": "Surf-Forecast"
+            "waterTempC": 15.7,
+            "airTempC": null,
+            "source": "Open-Meteo"
           },
           "wetsuit": {
             "suit": "4/3",
@@ -13206,7 +13206,7 @@
         "state": "go",
         "label": "Go bodyboarding",
         "headline": "Go bodyboarding: Baleal After work (16:30 start)",
-        "reason": "Baleal is the call for after work (16:30 start) — fun, forgiving bodyboard walls (1.2–1.5 m @ 14 s) with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank. Watch: surf-Forecast 0/10 white star (wind-affected).",
+        "reason": "Baleal is the call for after work (16:30 start) — fun, forgiving bodyboard walls (1.2–1.5 m @ 14 s) with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank.",
         "quote": "Clean walls on offer — grab the board and go."
       },
       "windows": [
@@ -13214,8 +13214,8 @@
           "spot": "Baleal",
           "spotId": "baleal",
           "windowEnd": "17:30",
-          "qualityScore": 68,
-          "conditionsScore": 36,
+          "qualityScore": 72,
+          "conditionsScore": 43,
           "preferenceScore": 3.8,
           "scoreBreakdown": [
             {
@@ -13236,7 +13236,7 @@
             },
             {
               "label": "Provider consensus",
-              "points": 0
+              "points": 7
             },
             {
               "label": "Personal surf log",
@@ -13261,11 +13261,11 @@
           "window": "After work (16:30 start)",
           "windowRaw": "After work",
           "windowTime": "16:30",
-          "score": 39.8,
+          "score": 46.8,
           "sessionLabel": "Safe fun",
           "sessionLabelRaw": "safe fun",
-          "confidenceLabel": "High confidence",
-          "confidenceLabelRaw": "high",
+          "confidenceLabel": "Medium confidence",
+          "confidenceLabelRaw": "medium",
           "surfline": "FAIR",
           "providerRatings": [
             {
@@ -13277,10 +13277,10 @@
             },
             {
               "name": "Surf-Forecast",
-              "value": "0 / 10",
-              "detail": "6 PM · period · white star",
-              "state": "available",
-              "starClean": false,
+              "value": "Unavailable",
+              "detail": "No session rating",
+              "state": "unavailable",
+              "starClean": null,
               "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
             },
             {
@@ -13302,7 +13302,7 @@
           ],
           "sourceVerdicts": {
             "surfline": "FAIR",
-            "surfForecast": 0,
+            "surfForecast": null,
             "swellmap": null
           },
           "surflineDetails": {
@@ -13318,7 +13318,7 @@
             "waterTempC": null,
             "airTempC": null
           },
-          "surfForecast": 0,
+          "surfForecast": null,
           "swellmap": null,
           "tide": {
             "status": "approximate",
@@ -13847,19 +13847,17 @@
             "alt": "Photo of Baleal surf spot"
           },
           "temperature": {
-            "waterTempC": null,
-            "airTempC": 13,
-            "source": "Surf-Forecast"
+            "waterTempC": 15.7,
+            "airTempC": null,
+            "source": "Open-Meteo"
           },
           "wetsuit": {
             "suit": "4/3",
             "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
           },
-          "explanation": "Baleal: 1.2–1.5 m @ 14 s, with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank. Watch out for: Surf-Forecast 0/10 white star (wind-affected).",
-          "shortExplanation": "Baleal is the call for after work (16:30 start) — fun, forgiving bodyboard walls (1.2–1.5 m @ 14 s) with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank. Watch: surf-Forecast 0/10 white star (wind-affected).",
-          "warnings": [
-            "Surf-Forecast 0/10 white star (wind-affected)"
-          ]
+          "explanation": "Baleal: 1.2–1.5 m @ 14 s, with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank.",
+          "shortExplanation": "Baleal is the call for after work (16:30 start) — fun, forgiving bodyboard walls (1.2–1.5 m @ 14 s) with workable offshore breeze (SE 25 km/h). Mid rising lines up well for this bank.",
+          "warnings": []
         },
         {
           "spot": "Lagide",
@@ -16989,8 +16987,8 @@
           "score": 27.8,
           "sessionLabel": "Safe fun",
           "sessionLabelRaw": "safe fun",
-          "confidenceLabel": "High confidence",
-          "confidenceLabelRaw": "high",
+          "confidenceLabel": "Medium confidence",
+          "confidenceLabelRaw": "medium",
           "surfline": "FAIR",
           "providerRatings": [
             {
@@ -17002,10 +17000,10 @@
             },
             {
               "name": "Surf-Forecast",
-              "value": "4 / 10",
-              "detail": "12 PM · period",
-              "state": "available",
-              "starClean": true,
+              "value": "Unavailable",
+              "detail": "No session rating",
+              "state": "unavailable",
+              "starClean": null,
               "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
             },
             {
@@ -17027,7 +17025,7 @@
           ],
           "sourceVerdicts": {
             "surfline": "FAIR",
-            "surfForecast": 4,
+            "surfForecast": null,
             "swellmap": null
           },
           "surflineDetails": {
@@ -17043,7 +17041,7 @@
             "waterTempC": null,
             "airTempC": null
           },
-          "surfForecast": 4,
+          "surfForecast": null,
           "swellmap": null,
           "tide": {
             "status": "approximate",
@@ -17512,7 +17510,7 @@
             "time": "13:00",
             "resolutionMinutes": 60
           },
-          "periodS": 15,
+          "periodS": 14,
           "windKph": 24.6,
           "windDirection": "SE",
           "windState": "off",
@@ -17563,16 +17561,16 @@
             "alt": "Photo of Baleal surf spot"
           },
           "temperature": {
-            "waterTempC": null,
-            "airTempC": 14,
-            "source": "Surf-Forecast"
+            "waterTempC": 15.7,
+            "airTempC": null,
+            "source": "Open-Meteo"
           },
           "wetsuit": {
             "suit": "4/3",
             "reason": "4/3 remains the safer default for Peniche unless water is warm and wind is light."
           },
-          "explanation": "Baleal: 1.2–1.8 m @ 15 s, with workable offshore breeze (SE 25 km/h). Best for forgiving sandy peaks and relaxed progression waves on S/SSE/SE offshore winds (or big winter swells when open spots max out). Watch out for: 14s+ at low tide can get heavy and uneven on the Baleal sandbanks; Low tide + solid swell energy — expect closeouts and waves clumping together.",
-          "shortExplanation": "Baleal (lunch) is the best shot on the coast at 1.2–1.8 m @ 15 s, with workable offshore breeze (SE 25 km/h). Wind is cross-shore/manageable rather than crisp offshore. Give Surfline or MEO Beachcam a quick look before leaving.",
+          "explanation": "Baleal: 1.2–1.8 m @ 14 s, with workable offshore breeze (SE 25 km/h). Best for forgiving sandy peaks and relaxed progression waves on S/SSE/SE offshore winds (or big winter swells when open spots max out). Watch out for: 14s+ at low tide can get heavy and uneven on the Baleal sandbanks; Low tide + solid swell energy — expect closeouts and waves clumping together.",
+          "shortExplanation": "Baleal (lunch) is the best shot on the coast at 1.2–1.8 m @ 14 s, with workable offshore breeze (SE 25 km/h). Wind is cross-shore/manageable rather than crisp offshore. Give Surfline or MEO Beachcam a quick look before leaving.",
           "warnings": [
             "14s+ at low tide can get heavy and uneven on the Baleal sandbanks",
             "Low tide + solid swell energy — expect closeouts and waves clumping together"
@@ -26339,7 +26337,7 @@
     "quote": "Quick cam check before leaving."
   },
   "conversationalSummary": {
-    "text": "TODAY after work, Baleal is the best available option, but it’s a bit on the bigger end of the comfort range, so I’d stick to a quick Surfline/MEO Beachcam check first. The wind direction looks promising and it should have enough water with a rising tide, but cam views will decide whether it’s actually lining up. If the cams don’t look much better than borderline, I’d save the drive—so check first and then commit.",
+    "text": "Pedro’s report for TODAY: Baleal is the best option after work (16:30 start), but it’s still borderline, mainly because it’s living on the bigger end of your comfort range. Before heading out, I’d check the Surfline cams and the MEO Beachcam—if it doesn’t look clearly on, there’s no point chasing it. Wind looks quite friendly for SE, and the tide should be rising, so you’re not starting from zero, but only commit if the cameras show it coming together.",
     "provider": "openai",
     "model": "gpt-5.4-nano",
     "cacheHit": true
@@ -26398,8 +26396,8 @@
     "score": 42.8,
     "sessionLabel": "Worth checking",
     "sessionLabelRaw": "check first",
-    "confidenceLabel": "High confidence",
-    "confidenceLabelRaw": "high",
+    "confidenceLabel": "Medium confidence",
+    "confidenceLabelRaw": "medium",
     "surfline": "FAIR TO GOOD",
     "providerRatings": [
       {
@@ -26411,10 +26409,10 @@
       },
       {
         "name": "Surf-Forecast",
-        "value": "5 / 10",
-        "detail": "6 PM · period",
-        "state": "available",
-        "starClean": true,
+        "value": "Unavailable",
+        "detail": "No session rating",
+        "state": "unavailable",
+        "starClean": null,
         "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
       },
       {
@@ -26436,7 +26434,7 @@
     ],
     "sourceVerdicts": {
       "surfline": "FAIR TO GOOD",
-      "surfForecast": 5,
+      "surfForecast": null,
       "swellmap": null
     },
     "surflineDetails": {
@@ -26452,7 +26450,7 @@
       "waterTempC": null,
       "airTempC": null
     },
-    "surfForecast": 5,
+    "surfForecast": null,
     "swellmap": null,
     "tide": {
       "status": "approximate",
@@ -26933,7 +26931,7 @@
     "periodS": 16,
     "windKph": 13.9,
     "windDirection": "SE",
-    "windState": "cross-off",
+    "windState": "off",
     "windStateLabel": "cross-shore",
     "windFit": "SE 14 km/h · clean offshore at Baleal",
     "windAssessment": {
@@ -26947,11 +26945,11 @@
       "speedKph": 13.9,
       "sector": "offshore",
       "geometricClass": "offshore",
-      "providerClass": "cross-offshore",
+      "providerClass": "offshore",
       "isSheltered": false,
       "quality": 83,
       "relativeAngleDeg": 35,
-      "conflict": true,
+      "conflict": false,
       "hardBlocked": false,
       "orientationConfidence": "known",
       "qualityBasis": "calibrated_spot_geometry",
@@ -26981,9 +26979,9 @@
       "alt": "Photo of Baleal surf spot"
     },
     "temperature": {
-      "waterTempC": null,
-      "airTempC": 15,
-      "source": "Surf-Forecast"
+      "waterTempC": 15.7,
+      "airTempC": null,
+      "source": "Open-Meteo"
     },
     "wetsuit": {
       "suit": "4/3",
@@ -29311,8 +29309,8 @@
       "score": 42.8,
       "sessionLabel": "Worth checking",
       "sessionLabelRaw": "check first",
-      "confidenceLabel": "High confidence",
-      "confidenceLabelRaw": "high",
+      "confidenceLabel": "Medium confidence",
+      "confidenceLabelRaw": "medium",
       "surfline": "FAIR TO GOOD",
       "providerRatings": [
         {
@@ -29324,10 +29322,10 @@
         },
         {
           "name": "Surf-Forecast",
-          "value": "5 / 10",
-          "detail": "6 PM · period",
-          "state": "available",
-          "starClean": true,
+          "value": "Unavailable",
+          "detail": "No session rating",
+          "state": "unavailable",
+          "starClean": null,
           "url": "https://www.surf-forecast.com/breaks/Baleal-Reef/forecasts/latest"
         },
         {
@@ -29349,7 +29347,7 @@
       ],
       "sourceVerdicts": {
         "surfline": "FAIR TO GOOD",
-        "surfForecast": 5,
+        "surfForecast": null,
         "swellmap": null
       },
       "surflineDetails": {
@@ -29365,7 +29363,7 @@
         "waterTempC": null,
         "airTempC": null
       },
-      "surfForecast": 5,
+      "surfForecast": null,
       "swellmap": null,
       "tide": {
         "status": "approximate",
@@ -29846,7 +29844,7 @@
       "periodS": 16,
       "windKph": 13.9,
       "windDirection": "SE",
-      "windState": "cross-off",
+      "windState": "off",
       "windStateLabel": "cross-shore",
       "windFit": "SE 14 km/h · clean offshore at Baleal",
       "windAssessment": {
@@ -29860,11 +29858,11 @@
         "speedKph": 13.9,
         "sector": "offshore",
         "geometricClass": "offshore",
-        "providerClass": "cross-offshore",
+        "providerClass": "offshore",
         "isSheltered": false,
         "quality": 83,
         "relativeAngleDeg": 35,
-        "conflict": true,
+        "conflict": false,
         "hardBlocked": false,
         "orientationConfidence": "known",
         "qualityBasis": "calibrated_spot_geometry",
@@ -29894,9 +29892,9 @@
         "alt": "Photo of Baleal surf spot"
       },
       "temperature": {
-        "waterTempC": null,
-        "airTempC": 15,
-        "source": "Surf-Forecast"
+        "waterTempC": 15.7,
+        "airTempC": null,
+        "source": "Open-Meteo"
       },
       "wetsuit": {
         "suit": "4/3",
